@@ -353,29 +353,43 @@ OFF_CATEGORY_FOR_WATCHED = re.compile(
 )
 
 
-def classify(title: str, buyer: str) -> tuple[bool, str]:
+def classify(title: str, buyer: str, detail: str = "") -> tuple[bool, str]:
     """(is_genuine, reason) — the reason is human-readable either way, so a rejection is always
     traceable to a decision and an acceptance is always traceable to which of the two rules fired."""
+    # ⚠ Negative patterns are matched on the HEADLINE only. The eForms description is long prose
+    # and routinely mentions incidental things ("les locaux", "la formation des utilisateurs"), so
+    # letting it veto would reject real software tenders on a passing phrase. Detail may only ADD
+    # subject signal, never remove it.
     text = title or ""
+    haystack = f"{title or ''} · {detail or ''}"
     for pattern, reason in NEGATIVE_PATTERNS:
         if pattern.search(text):
             return False, f"rejected — {reason} (matched {pattern.pattern!r})"
 
-    hit = next((p for p in POSITIVE_PATTERNS if p.search(text)), None)
+    hit = next((p for p in POSITIVE_PATTERNS if p.search(haystack)), None)
+    hit_label = repr(hit.pattern) if hit else None
+    if hit is None:
+        # The register's OWN CPV classification, which needs no language handling and is the
+        # regulator's judgement rather than ours. Named in the reason by its actual code, because
+        # "matched 'CPV\d+'" tells a human nothing.
+        cpv = re.search(r"CPV(" + "|".join(CPV_RELEVANT) + r")\d*", haystack)
+        if cpv:
+            hit = cpv
+            hit_label = f"the notice's own CPV classification {cpv.group(0)[3:]}"
     watched = _watched_buyer_match(buyer or "")
 
     if hit:
-        if SYSTEM_INDICATOR.search(text):
-            return True, f"title mentions {hit.pattern!r} with a system/software indicator"
+        if SYSTEM_INDICATOR.search(haystack):
+            return True, f"subject matches {hit_label} with a system/software indicator"
         if watched:
             return True, (
-                f"issued by {watched} (a watched buyer) and matches {hit.pattern!r}, but the title "
+                f"issued by {watched} (a watched buyer) and matches {hit_label}, but the title "
                 f"carries no system/software word — looks like a management/advisory SERVICE "
                 f"mandate rather than a software procurement; confirm manually before treating as "
                 f"biddable"
             )
         return False, (
-            f"matched category term {hit.pattern!r} but no system/software/platform indicator — "
+            f"matched category term {hit_label} but no system/software/platform indicator — "
             f"looks like a service or advisory mandate, not a software procurement"
         )
 
@@ -407,6 +421,13 @@ class Notice:
     deadline: Optional[str]     # YYYY-MM-DD or None — never invented
     published: Optional[str]    # YYYY-MM-DD or None
     url: str
+    #: ⚠ The subject as the notice ACTUALLY states it, when the headline does not.
+    #: BOAMP's `objet` is frequently a useless generic — the FRR's transition-management mandate
+    #: (2026-11-04, CPV 66140000) is published with `objet` = "Prestations de services". Classifying
+    #: on `objet` alone therefore risks the expensive kind of miss: a real tender whose description
+    #: says "logiciel de gestion de portefeuille" under a headline that says nothing. This carries
+    #: the eForms project name, description and CPV labels so `classify` can see them.
+    detail: str = ""
 
 
 # ---------------------------------------------------------------------------
@@ -504,6 +525,38 @@ def fetch_boamp(*, today_iso: Optional[str] = None) -> tuple[list[dict], int]:
     return records, (total or 0)
 
 
+#: CPV divisions that are a positive subject signal in their own right. 6614 is *portfolio
+#: management*, which is exactly the label BOAMP put on a notice whose `objet` said nothing.
+CPV_RELEVANT = ("6614", "6615", "6612", "6613", "7221", "7222", "7226", "7231", "7260")
+
+
+def _boamp_detail(rec: dict) -> str:
+    """The notice's real subject, dug out of the eForms payload BOAMP ships in `donnees`.
+
+    Best-effort and deliberately forgiving: `donnees` is a deeply nested UBL/eForms document whose
+    shape varies by notice subtype, so this pulls the fields by name from the flattened JSON rather
+    than walking a schema we would have to guess at. A notice without it simply classifies on its
+    headline, exactly as before — this can add signal, never remove it.
+    """
+    raw = rec.get("donnees")
+    if not raw:
+        return ""
+    try:
+        blob = json.dumps(json.loads(raw) if isinstance(raw, str) else raw, ensure_ascii=False)
+    except (TypeError, ValueError):
+        return ""
+    parts: list[str] = []
+    # ProcurementProject Name / Description, wherever they sit in the tree
+    for m in re.finditer(r'"cbc:(?:Name|Description)":\s*\{[^{}]*?"#text":\s*"([^"]{4,600})"', blob):
+        parts.append(m.group(1))
+    # CPV codes, as a structured subject signal that needs no language handling at all
+    for code in set(re.findall(r'"cbc:ItemClassificationCode":\s*\{[^{}]*?"#text":\s*"(\d{4,8})"', blob)):
+        if code.startswith(CPV_RELEVANT):
+            parts.append(f"CPV{code}")
+    text = " · ".join(dict.fromkeys(parts))
+    return text[:4000]
+
+
 def _boamp_to_notice(rec: dict) -> Notice:
     idweb = str(rec.get("idweb") or rec.get("id") or "")
     deadline = rec.get("datelimitereponse")
@@ -515,6 +568,7 @@ def _boamp_to_notice(rec: dict) -> Notice:
         deadline=deadline[:10] if deadline else None,
         published=rec.get("dateparution"),
         url=rec.get("url_avis") or f"https://www.boamp.fr/pages/avis/?q=idweb:{idweb}",
+        detail=_boamp_detail(rec),
     )
 
 
@@ -683,7 +737,7 @@ def _ted_to_notice(rec: dict) -> Notice:
 def _classify_all(notices: list[Notice]) -> tuple[list[dict], list[dict]]:
     hits, rejected = [], []
     for n in sorted(notices, key=lambda x: (x.source, x.source_id)):
-        ok, why = classify(n.title, n.buyer)
+        ok, why = classify(n.title, n.buyer, n.detail)
         entry = {
             "source": n.source, "id": n.source_id, "title": n.title, "buyer": n.buyer,
             "deadline": n.deadline, "published": n.published, "url": n.url, "why": why,

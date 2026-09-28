@@ -315,3 +315,70 @@ def test_format_report_mentions_a_failed_source(monkeypatch):
     rep = bf.run()
     out = bf.format_report(rep)
     assert "FAILED" in out and "BOAMP" in out
+
+
+# -- the eForms detail, and why classifying on `objet` alone is not enough ----
+
+def _donnees(name: str, description: str = "", cpv: str = "") -> dict:
+    """A BOAMP record shaped like the real thing: the subject lives in `donnees`, not `objet`."""
+    inner = {"cac:ProcurementProject": {
+        "cbc:Name": {"@languageID": "FRA", "#text": name},
+        "cbc:Description": {"@languageID": "FRA", "#text": description or name},
+    }}
+    if cpv:
+        inner["cac:MainCommodityClassification"] = {
+            "cbc:ItemClassificationCode": {"@listName": "cpv", "#text": cpv}}
+    return {"idweb": "26-90470", "objet": "Prestations de services",
+            "nomacheteur": "FONDS DE RESERVE POUR LES RETRAITES",
+            "datelimitereponse": "2026-11-04T11:00:00+00:00",
+            "donnees": {"EFORMS": {"ContractNotice": inner}}}
+
+
+def test_the_real_subject_is_read_out_of_the_eforms_payload():
+    """⚠ The miss this exists to prevent, from a real notice on 2026-09-28.
+
+    The FRR published its transition-management mandate (CPV 66140000) with
+    `objet` = "Prestations de services" — a headline that says nothing at all. A radar that reads
+    only `objet` cannot tell that notice from a catering contract, so a genuine software tender
+    hiding under a generic headline would be silently dropped. That is the expensive direction of
+    error: a false positive costs a glance, a false negative costs the tender.
+    """
+    rec = _donnees("MARCHE 2026FRR03-GESTION DES OPERATIONS DE TRANSITION", cpv="66140000")
+    n = bf._boamp_to_notice(rec)
+    assert "TRANSITION" in n.detail
+    assert "CPV66140000" in n.detail
+
+
+def test_a_generic_objet_hiding_a_software_tender_is_surfaced():
+    rec = _donnees("Acquisition d'un logiciel de gestion de portefeuille",
+                   "Fourniture et maintenance d'une solution de gestion de portefeuille")
+    n = bf._boamp_to_notice(rec)
+    assert bf.classify(n.title, "Ville de Rien", n.detail)[0], "detail must rescue a blank headline"
+    # and on the headline alone it would have been missed entirely
+    assert not bf.classify(n.title, "Ville de Rien")[0]
+
+
+def test_detail_may_add_subject_signal_but_never_veto():
+    """Negative patterns read the HEADLINE only.
+
+    eForms descriptions are long prose that routinely mention incidental things — premises, user
+    training, insurance clauses. Letting that veto would reject real software tenders on a passing
+    phrase, so `detail` is allowed to add signal and never to remove it.
+    """
+    rec = _donnees("Logiciel de gestion de portefeuille",
+                   "Le marche comprend la formation des utilisateurs et l'assurance des locaux")
+    n = bf._boamp_to_notice(rec)
+    assert bf.classify(n.title, "Ville de Rien", n.detail)[0]
+
+
+def test_a_notice_without_eforms_still_classifies_on_its_headline():
+    """This can only add signal — a notice with no `donnees` behaves exactly as before."""
+    n = bf._boamp_to_notice({"idweb": "x", "objet": "Location de vehicules", "nomacheteur": "Ville"})
+    assert n.detail == ""
+    assert not bf.classify(n.title, n.buyer, n.detail)[0]
+
+
+def test_unparseable_eforms_is_survived_rather_than_raising():
+    n = bf._boamp_to_notice({"idweb": "x", "objet": "Prestations", "nomacheteur": "Ville",
+                             "donnees": "{not json"})
+    assert n.detail == ""
