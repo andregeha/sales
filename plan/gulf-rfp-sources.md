@@ -246,3 +246,55 @@ Even fully read, ADGPG holds **0 finance-adjacent notices of 140 today**, and th
 municipalities, transport and education. Its worth is as a **radar** — Abu Dhabi's Department of
 Finance, its pension fund and its Investment Office are registered buyers, so a relevant notice
 *could* appear — not as a source of volume. That is a reason to build it eventually, not urgently.
+
+---
+
+## Dubai — eSupply (`esupply.dubai.gov.ae`), probed 2026-09-28
+
+**Decision: do not build. Read it by hand if at all.** The evidence, in order.
+
+### The good news, and it corrects an assumption we were carrying
+**Dubai eSupply's "Current Opportunities" list is PUBLIC — no login, no supplier account.** That
+matters beyond Dubai: we had concluded from ENBD and DIB (both HTTP 412 without a session) that a
+JAGGAER portal always requires an account. It does not. Dubai Government runs JAGGAER too, and
+publishes its open list to anyone with a browser. The blocker at ENBD/DIB is those banks' own
+configuration, not the platform.
+
+### The bad news: it is browser-only
+- `GET /esop/toolkit/opportunity/current/list.si?…` from a plain HTTP client → **HTTP 401**, body
+  "Your session is invalid or expired". Cold, and with cookies warmed from the portal index first.
+- The app's own guest entry point `/esop/guest/home.do` → **HTTP 403**, and following it to the list
+  yields a **browser-capability gate** ("Upgrade Your Browser"), because our honest User-Agent is
+  not recognised as a modern browser.
+- The list is server-rendered into `list.si` (no XHR to intercept — the ADGPG trick does not apply),
+  inside a stateful Dojo app whose paging is a JS form post (`pagingHiddenIdnull` +
+  `setListUserAct`). ⚠ This is **EBRD-class**: a stateful portal we have already, deliberately,
+  refused to guess at. Reading it from code would mean impersonating a browser and driving that
+  state — a headless-browser dependency no other connector here carries.
+
+### Measured yield — and ⚠ the read was PARTIAL, stated plainly
+Read **100 of roughly 200** open notices, via the browser pane. The paging control did not advance
+when driven and was not forced, so the second page is **unread**. What the first 100 contain:
+
+| Buyer | Notices |
+|---|---:|
+| Dubai Municipality | 63 |
+| Dubai Academic Health Corporation | 20 |
+| Dubai South | 9 |
+| DIEZA | 3 |
+| Others (Land Dept, RTA, DHA, Housing, GDRFA) | 5 |
+
+**Zero from any financial buyer** — no Department of Finance, no Financial Audit Department, no
+Dubai Chamber, despite all three being registered entities on the portal. **Zero in our category.**
+The single term-match was "Managed Service for Enterprise Architecture Practice & Platform" (Dubai
+Municipality), which is not ours. The rest is vehicle parts, wheel loaders, golf cars and medical
+supply.
+
+### Why that settles it
+This is the same profile as Abu Dhabi — 132 notices, 0 in our category — but at a far higher cost to
+read: ADGPG is one honest form-encoded POST, Dubai needs a browser we would have to pretend to be.
+**A source with zero measured yield does not justify the one dependency we have so far avoided.**
+
+**Revisit if** Andre wants Dubai watched anyway (it is a ten-minute manual check of a public page,
+and the deciding fact would be a Department of Finance notice appearing at all), or if a headless
+browser enters this workspace for some other reason — at which point Dubai comes almost free.
