@@ -272,7 +272,7 @@
     },
     {
       "candidates": 1,
-      "gap": "No register can close this cell. A single-family office is not a licensed activity in France, so it appears on no regulator's list by construction. The registry is the only instrument, and it proposes rather than proves — which is why these arrive as scored candidates for a human.",
+      "gap": "No register can close this cell. A single-family office is not a licensed activity in France, so it appears on no regulator's list by construction. The registry is the only instrument, and it proposes rather than proves — which is why these arrive as scored candidates for a human.\n\n⚠ As measured on 2026-09-28 this cell should be read as EFFECTIVELY UNFED, not as fed by SIRENE. Two sources are named above and between them they have produced one candidate. Naming an instrument that yields nothing is the same failure this file exists to prevent — a zero that looks like a thin market when it is really a missing instrument.\n\nWhat would actually close it is a non-register instrument (directories, press, referral), the same conclusion already reached for UAE and Saudi family offices. That is an open question for Andre, not something to infer.",
       "market": "France",
       "records": 0,
       "segment": "family_office",
@@ -281,7 +281,13 @@
           "connector": "sirene-france",
           "kind": "registry",
           "name": "SIRENE / recherche-entreprises (NAF 64.20Z, 70.10Z)",
-          "note": "Candidates only, never records. 64.20Z is every holding company in France; a handful are family offices."
+          "note": "Candidates only, never records. 64.20Z is every holding company in France; a handful are family offices. ⚠ MEASURED 2026-09-28: this instrument is declared but is NOT in practice delivering — of 300 live sirene-france candidates, 64.20Z contributes **0** and 70.10Z contributes **1**. The cause is a deliberate gate, not a bug: both are BROAD_CODES, so a row only becomes a candidate if incorporated within NEW_ENTITY_DAYS (540). Without it 64.20Z alone would bury the queue. The design is right; the coverage claim was not."
+        },
+        {
+          "connector": "orias-france",
+          "kind": "register",
+          "name": "ORIAS (register of insurance/banking/finance intermediaries)",
+          "note": "A CORROBORATION instrument, not a feed — it creates nothing and cannot be enumerated (no bulk export, no reachable pagination, category-alone returns a nonsense 21). Its use is to tell a real advice firm from a holding company by SIREN. ⚠ MEASURED 2026-09-28: 0 of all 300 sirene-france candidates carry ANY ORIAS registration. That is coherent rather than alarming — the 300 are 66.30Z (100), 66.12Z (100), 64.30Z (99) and 70.10Z (1), which are AMF-regulated or not intermediaries at all. ORIAS-registered advisers declare 66.19B. We do not sweep 66.19B, and adding it is not obviously right either: it hits the API's 10,000 ceiling and its largest firms are mortgage brokers (CAFPI, Artemis Courtage)."
         }
       ],
       "unfed": false
