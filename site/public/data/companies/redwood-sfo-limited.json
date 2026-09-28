@@ -1,5 +1,12 @@
 {
-  "activities": [],
+  "activities": [
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://www.redwoodsfo.ae/, https://www.redwoodsfo.ae/. Applied email info@redwood.ae. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
+    }
+  ],
   "city": "Dubai",
   "contacts": [
     {
@@ -12,6 +19,17 @@
       "role": "unknown",
       "source": "Public-source verification 2026-09-24: LinkedIn profile titled 'Redwood SFO Limited'; role not stated in the source and deliberately not inferred",
       "title": null
+    },
+    {
+      "email": "info@redwood.ae",
+      "language": null,
+      "linkedin": null,
+      "name": "Redwood SFO Limited — general enquiries",
+      "notes": null,
+      "phone": null,
+      "role": "unknown",
+      "source": "Email published on https://www.redwoodsfo.ae/",
+      "title": "General enquiries"
     }
   ],
   "country": "UAE",
@@ -22,8 +40,8 @@
     "reasoning": null,
     "score": null
   },
-  "has_contact_route": false,
-  "has_email": false,
+  "has_contact_route": true,
+  "has_email": true,
   "has_linkedin": false,
   "has_phone": false,
   "legal_name": null,
@@ -54,6 +72,6 @@
     "promoted-from-candidate"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://www.redwoodsfo.ae/"
 }

@@ -28,11 +28,27 @@ tags:
 - saudi
 - promoted-from-candidate
 created: '2026-09-24'
-updated: '2026-09-24'
-contacts: []
+updated: '2026-09-28'
+contacts:
+- name: Majd Investment — general enquiries
+  title: General enquiries
+  role: unknown
+  email: null
+  phone: '+966138195555'
+  linkedin: null
+  language: null
+  notes: null
+  source: Phone published on https://majd.sa/
 fit:
   score: null
   reasoning: null
   disqualified_reason: null
-activities: []
+activities:
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://majd.sa/, https://majd.sa/en/contact-us, https://majd.sa/job-opportunities/Error,
+    https://majd.sa/overview-career/Error. Applied phone +966138195555. Every address here was printed
+    on the firm''s own site and transcribed, never constructed — challenge any of it against the page
+    it came from.'
+  link: null
 next_action: null

@@ -1,5 +1,12 @@
 {
-  "activities": [],
+  "activities": [
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://alrajhi-partners.com/, https://alrajhi-partners.com/, https://alrajhi-partners.com/our-team/. Applied email info@alrajhi-partners.com, phone +966112214000. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
+    }
+  ],
   "city": "Riyadh",
   "contacts": [
     {
@@ -34,6 +41,17 @@
       "role": "unknown",
       "source": "Public-source research 2026-09-24: Firm's own team page",
       "title": "Managing Director"
+    },
+    {
+      "email": "info@alrajhi-partners.com",
+      "language": null,
+      "linkedin": null,
+      "name": "AlRajhi Partners — general enquiries",
+      "notes": null,
+      "phone": "+966112214000",
+      "role": "unknown",
+      "source": "Email published on https://alrajhi-partners.com/ · Phone published on https://alrajhi-partners.com/",
+      "title": "General enquiries"
     }
   ],
   "country": "Saudi Arabia",
@@ -44,10 +62,10 @@
     "reasoning": null,
     "score": null
   },
-  "has_contact_route": false,
-  "has_email": false,
+  "has_contact_route": true,
+  "has_email": true,
   "has_linkedin": false,
-  "has_phone": false,
+  "has_phone": true,
   "legal_name": null,
   "linkedin": null,
   "name": "AlRajhi Partners",
@@ -75,6 +93,6 @@
     "promoted-from-candidate"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://alrajhi-partners.com/"
 }

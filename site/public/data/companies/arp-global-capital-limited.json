@@ -17,19 +17,25 @@
       "link": null,
       "summary": "Open-web enrichment sweep. Applied: website https://arpglobalcapital.com; contact Yusuf Alireza; contact Krishna Rao. Evidence: arpglobalcapital.com/contact-us (fetched 2026-09-24). Every value was transcribed from a published source — nothing was constructed from a domain.",
       "type": "research"
+    },
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://arpglobalcapital.com, https://arpglobalcapital.com, https://arpglobalcapital.com/contact-us, https://arpglobalcapital.com/leadership-team. Applied email investor@arpglobalcapital.com (personal-looking; no role address published). Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
     }
   ],
   "city": "Dubai",
   "contacts": [
     {
-      "email": null,
+      "email": "investor@arpglobalcapital.com",
       "language": "en",
       "linkedin": null,
       "name": "ARP Global Capital Limited — switchboard (register-published)",
       "notes": "Telephone number as published by the DFSA on its own public register — not a guessed number and not an individual's line. Use it to reach a named person, not as the first touch itself.",
       "phone": "971 4 317 7000",
       "role": "unknown",
-      "source": "DFSA public register, https://www.dfsa.ae/public-register/firms/arp-global-capital-limited",
+      "source": "DFSA public register, https://www.dfsa.ae/public-register/firms/arp-global-capital-limited · Email published on https://arpglobalcapital.com",
       "title": "General enquiries"
     },
     {
@@ -64,7 +70,7 @@
     "score": 53
   },
   "has_contact_route": true,
-  "has_email": false,
+  "has_email": true,
   "has_linkedin": false,
   "has_phone": true,
   "legal_name": "ARP Global Capital Limited",
@@ -95,6 +101,6 @@
     "asset-manager"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://arpglobalcapital.com"
 }

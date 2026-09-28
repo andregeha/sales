@@ -412,10 +412,10 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Abbey Road Investment Group",
     "regulator": null,
     "score": null,
@@ -429,7 +429,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://abbeyroadig.com/"
   },
   {
@@ -2356,10 +2356,10 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Al Majid Investment Co. (L.L.C.)",
     "regulator": null,
     "score": null,
@@ -2373,7 +2373,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://www.al-majid.com/"
   },
   {
@@ -2462,8 +2462,8 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Al Rajhi Bank",
@@ -2482,7 +2482,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.alrajhibank.com.sa/"
   },
   {
@@ -3011,8 +3011,8 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Alinma Bank",
@@ -3031,7 +3031,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.alinma.com/"
   },
   {
@@ -3382,10 +3382,10 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Almulla Capital",
     "regulator": null,
     "score": null,
@@ -3399,7 +3399,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://almullacapital.com/"
   },
   {
@@ -3459,7 +3459,7 @@
     "country": "UAE",
     "created": "2026-09-22",
     "has_contact_route": true,
-    "has_email": false,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": true,
     "name": "Alpen Asset Advisors Limited",
@@ -3476,7 +3476,7 @@
       "asset-manager"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://alpenassetadvisors.com"
   },
   {
@@ -3613,10 +3613,10 @@
     "city": "Riyadh",
     "country": "Saudi Arabia",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "AlRajhi Partners",
     "regulator": null,
     "score": null,
@@ -3630,7 +3630,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://alrajhi-partners.com/"
   },
   {
@@ -3739,8 +3739,8 @@
     "city": "Abu Dhabi",
     "country": "UAE",
     "created": "2026-09-22",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Alteia Investment Management Ltd",
@@ -3760,7 +3760,7 @@
       "fsra"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://alteiafund.com"
   },
   {
@@ -4050,10 +4050,10 @@
     "city": "Riyadh",
     "country": "Saudi Arabia",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "AlTouq Group",
     "regulator": null,
     "score": null,
@@ -4067,7 +4067,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://altouq.com/"
   },
   {
@@ -5473,10 +5473,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Arab National Bank (ANB)",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -5493,7 +5493,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://anb.com.sa/web/anb"
   },
   {
@@ -6288,10 +6288,10 @@
     "city": "Abu Dhabi",
     "country": "UAE",
     "created": "2026-09-22",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Arolla Finance Limited",
     "regulator": "FSRA (ADGM)",
     "score": 62,
@@ -6309,7 +6309,7 @@
       "fsra"
     ],
     "trigger": "licence granted 2025-08-20, still early-stage but not brand new (12)",
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://arolla.ae"
   },
   {
@@ -6342,7 +6342,7 @@
     "country": "UAE",
     "created": "2026-09-22",
     "has_contact_route": true,
-    "has_email": false,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": true,
     "name": "ARP Global Capital Limited",
@@ -6359,7 +6359,7 @@
       "asset-manager"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://arpglobalcapital.com"
   },
   {
@@ -6575,10 +6575,10 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-22",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Asanga Capital Limited",
     "regulator": "DFSA (DIFC)",
     "score": 53,
@@ -6593,7 +6593,7 @@
       "asset-manager"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://asanga-capital.com"
   },
   {
@@ -6755,7 +6755,7 @@
     "country": "UAE",
     "created": "2026-09-22",
     "has_contact_route": true,
-    "has_email": false,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": true,
     "name": "Asia Research & Capital Management (DIFC) Limited",
@@ -6772,7 +6772,7 @@
       "asset-manager"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://arcmcap.com"
   },
   {
@@ -8403,8 +8403,8 @@
     "city": "Abu Dhabi",
     "country": "UAE",
     "created": "2026-09-22",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Balmoral Partners Investment Management Ltd",
@@ -8424,7 +8424,7 @@
       "fsra"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://balmoral-im.com"
   },
   {
@@ -8536,10 +8536,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Bank AlJazira",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -8556,7 +8556,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.bankaljazira.com/en-us/Personal-Banking"
   },
   {
@@ -8773,10 +8773,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Bank of Jordan",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -8793,7 +8793,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://bankofjordan.com/en"
   },
   {
@@ -10409,10 +10409,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Banque Saudi Fransi (BSF)",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -10429,7 +10429,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://bsf.sa/english/home"
   },
   {
@@ -12074,8 +12074,8 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Boschen Family Office",
@@ -12091,7 +12091,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://boschen.com/"
   },
   {
@@ -18480,10 +18480,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "D360 Bank",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -18500,15 +18500,15 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://d360.com/en"
   },
   {
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Daher Investments",
@@ -18524,7 +18524,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://daherinvestments.com/"
   },
   {
@@ -19161,8 +19161,8 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Deutsche Bank",
@@ -19181,7 +19181,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.db.com/index?language_id=1&kid=index-e-htm.redirect-en.shortcut"
   },
   {
@@ -26467,10 +26467,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Gulf International Bank - Saudi Arabia (GIB-SA)",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -26487,7 +26487,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.gib.com/ksa/en"
   },
   {
@@ -29355,10 +29355,10 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Investment Trading Group LLC (ITG)",
     "regulator": null,
     "score": null,
@@ -29372,7 +29372,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://www.altayer.com/"
   },
   {
@@ -29960,10 +29960,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "J.P. Morgan Chase N.A",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -29980,7 +29980,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.jpmorgan.com/SA/en/about-us"
   },
   {
@@ -33683,10 +33683,10 @@
     "city": "Dammam",
     "country": "Saudi Arabia",
     "created": "2026-09-24",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Majd Investment",
     "regulator": null,
     "score": null,
@@ -33700,7 +33700,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://majd.sa/"
   },
   {
@@ -34340,10 +34340,10 @@
     "city": "Riyadh",
     "country": "Saudi Arabia",
     "created": "2026-09-24",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "MASIC (Mohammed I. Alsubeaei & Sons Investment Company)",
     "regulator": null,
     "score": null,
@@ -34357,7 +34357,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://masic.com.sa/"
   },
   {
@@ -34566,8 +34566,8 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "McFaddens & Co (UAE)",
@@ -34583,7 +34583,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://mcfaddensandco.com/"
   },
   {
@@ -36864,10 +36864,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "National Bank of Iraq",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -36884,17 +36884,17 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.nbi.iq/en/personal"
   },
   {
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "National Bank of Kuwait (NBK)",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -36911,7 +36911,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.nbk.com/ksa/"
   },
   {
@@ -36943,8 +36943,8 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "National Bank of Pakistan (NBP)",
@@ -36963,7 +36963,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.nbp.com.pk/"
   },
   {
@@ -39148,10 +39148,10 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Onyx Blue Capital Ltd",
     "regulator": "DFSA (DIFC)",
     "score": null,
@@ -39166,7 +39166,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "http://onyxbluecapital.com/"
   },
   {
@@ -40463,10 +40463,10 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Pharos MFO",
     "regulator": null,
     "score": null,
@@ -40480,7 +40480,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://www.pharosmfo.com/"
   },
   {
@@ -42903,8 +42903,8 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Redwood SFO Limited",
@@ -42921,7 +42921,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://www.redwoodsfo.ae/"
   },
   {
@@ -43446,10 +43446,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Riyad Bank",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -43466,7 +43466,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.riyadbank.com/"
   },
   {
@@ -44802,10 +44802,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Saudi Awwal Bank (SAB)",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -44822,7 +44822,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.sab.com/en/personal/"
   },
   {
@@ -44910,10 +44910,10 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Saudi Investment Bank",
     "regulator": "SAMA (Saudi Central Bank)",
     "score": 43,
@@ -44930,7 +44930,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.saib.com.sa/en"
   },
   {
@@ -45276,10 +45276,10 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
+    "has_contact_route": true,
     "has_email": false,
     "has_linkedin": false,
-    "has_phone": false,
+    "has_phone": true,
     "name": "Seddiqi & Sons Investment (L.L.C.)",
     "regulator": null,
     "score": null,
@@ -45293,7 +45293,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://seddiqiholding.com/"
   },
   {
@@ -46836,8 +46836,8 @@
     "city": null,
     "country": "Saudi Arabia",
     "created": "2026-09-25",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Sohar International Bank",
@@ -46856,7 +46856,7 @@
       "sama"
     ],
     "trigger": null,
-    "updated": "2026-09-25",
+    "updated": "2026-09-28",
     "website": "https://www.sib.om/"
   },
   {
@@ -47687,8 +47687,8 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Stonegate Capital (UAE)",
@@ -47704,7 +47704,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://stonegatecapitaluae.com/"
   },
   {
@@ -51947,8 +51947,8 @@
     "city": "Dubai",
     "country": "UAE",
     "created": "2026-09-24",
-    "has_contact_route": false,
-    "has_email": false,
+    "has_contact_route": true,
+    "has_email": true,
     "has_linkedin": false,
     "has_phone": false,
     "name": "Vivium Holding",
@@ -51964,7 +51964,7 @@
       "promoted-from-candidate"
     ],
     "trigger": null,
-    "updated": "2026-09-24",
+    "updated": "2026-09-28",
     "website": "https://viviumholding.com/"
   },
   {

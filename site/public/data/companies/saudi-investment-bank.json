@@ -5,10 +5,28 @@
       "link": "https://www.sama.gov.sa/en-US/supervision/licenseentities/pages/default.aspx",
       "summary": "Appeared as a new entry in the SAMA (Saudi Central Bank) register of licensed banks. Licence 40, Local Banks. Detected by the automated register diff; every field here is as the register publishes it and nothing has been inferred. Not yet researched or enriched.",
       "type": "research"
+    },
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://www.saib.com.sa/en, https://www.saib.com.sa/en/cash-management, https://www.saib.com.sa/en/treasury-management-and-investments. Applied phone +966114778433. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
     }
   ],
   "city": null,
-  "contacts": [],
+  "contacts": [
+    {
+      "email": null,
+      "language": null,
+      "linkedin": null,
+      "name": "Saudi Investment Bank — general enquiries",
+      "notes": null,
+      "phone": "+966114778433",
+      "role": "unknown",
+      "source": "Phone published on https://www.saib.com.sa/en",
+      "title": "General enquiries"
+    }
+  ],
   "country": "Saudi Arabia",
   "created": "2026-09-25",
   "description": null,
@@ -17,10 +35,10 @@
     "reasoning": "Fit 40/60: priority segment bank (20) + priority market Saudi Arabia (15) + regulated by SAMA (Saudi Central Bank) (5). Trigger 0/25: no licence date published, so no datable trigger. Access 3/15: generic company contact published on the register (3). Scored automatically from the SAMA (Saudi Central Bank) register of licensed banks at first sighting. Fit points are awarded only where the register itself states the fact; anything it is silent on scores zero rather than being assumed. Enrich before outreach.",
     "score": 43
   },
-  "has_contact_route": false,
+  "has_contact_route": true,
   "has_email": false,
   "has_linkedin": false,
-  "has_phone": false,
+  "has_phone": true,
   "legal_name": "البنك السعودي للاستثمار",
   "linkedin": null,
   "name": "Saudi Investment Bank",
@@ -51,6 +69,6 @@
     "sama"
   ],
   "trigger": null,
-  "updated": "2026-09-25",
+  "updated": "2026-09-28",
   "website": "https://www.saib.com.sa/en"
 }

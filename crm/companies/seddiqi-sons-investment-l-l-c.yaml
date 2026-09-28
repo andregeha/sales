@@ -25,11 +25,27 @@ tags:
 - uae
 - promoted-from-candidate
 created: '2026-09-24'
-updated: '2026-09-24'
-contacts: []
+updated: '2026-09-28'
+contacts:
+- name: Seddiqi & Sons Investment (L.L.C.) — general enquiries
+  title: General enquiries
+  role: unknown
+  email: null
+  phone: '+97145114444'
+  linkedin: null
+  language: null
+  notes: null
+  source: Phone published on https://seddiqiholding.com/contact
 fit:
   score: null
   reasoning: null
   disqualified_reason: null
-activities: []
+activities:
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://seddiqiholding.com/, https://seddiqiholding.com/contact,
+    https://seddiqiholding.com/join-our-team, https://seddiqiholding.com/about. Applied phone +97145114444.
+    Every address here was printed on the firm''s own site and transcribed, never constructed — challenge
+    any of it against the page it came from.'
+  link: null
 next_action: null

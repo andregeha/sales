@@ -1,7 +1,26 @@
 {
-  "activities": [],
+  "activities": [
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://www.altayer.com/, https://www.altayer.com/contact. Applied phone +97142011111. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
+    }
+  ],
   "city": "Dubai",
-  "contacts": [],
+  "contacts": [
+    {
+      "email": null,
+      "language": null,
+      "linkedin": null,
+      "name": "Investment Trading Group LLC (ITG) — general enquiries",
+      "notes": null,
+      "phone": "+97142011111",
+      "role": "unknown",
+      "source": "Phone published on https://www.altayer.com/contact",
+      "title": "General enquiries"
+    }
+  ],
   "country": "UAE",
   "created": "2026-09-24",
   "description": null,
@@ -10,10 +29,10 @@
     "reasoning": null,
     "score": null
   },
-  "has_contact_route": false,
+  "has_contact_route": true,
   "has_email": false,
   "has_linkedin": false,
-  "has_phone": false,
+  "has_phone": true,
   "legal_name": null,
   "linkedin": null,
   "name": "Investment Trading Group LLC (ITG)",
@@ -41,6 +60,6 @@
     "promoted-from-candidate"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://www.altayer.com/"
 }

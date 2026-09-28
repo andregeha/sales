@@ -1,7 +1,26 @@
 {
-  "activities": [],
+  "activities": [
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://majd.sa/, https://majd.sa/en/contact-us, https://majd.sa/job-opportunities/Error, https://majd.sa/overview-career/Error. Applied phone +966138195555. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
+    }
+  ],
   "city": "Dammam",
-  "contacts": [],
+  "contacts": [
+    {
+      "email": null,
+      "language": null,
+      "linkedin": null,
+      "name": "Majd Investment — general enquiries",
+      "notes": null,
+      "phone": "+966138195555",
+      "role": "unknown",
+      "source": "Phone published on https://majd.sa/",
+      "title": "General enquiries"
+    }
+  ],
   "country": "Saudi Arabia",
   "created": "2026-09-24",
   "description": null,
@@ -10,10 +29,10 @@
     "reasoning": null,
     "score": null
   },
-  "has_contact_route": false,
+  "has_contact_route": true,
   "has_email": false,
   "has_linkedin": false,
-  "has_phone": false,
+  "has_phone": true,
   "legal_name": null,
   "linkedin": null,
   "name": "Majd Investment",
@@ -41,6 +60,6 @@
     "promoted-from-candidate"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://majd.sa/"
 }

@@ -11,6 +11,12 @@
       "link": null,
       "summary": "Open-web enrichment sweep. Applied: website https://alteiafund.com; contact Mariam Ballaith. Evidence: adgm.com register, alteiafund.com (2026-09-24). Every value was transcribed from a published source — nothing was constructed from a domain.",
       "type": "research"
+    },
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://alteiafund.com, https://alteiafund.com/contact-us/, https://alteiafund.com/about/, https://alteiafund.com/about/. Applied email contact@alteiafund.com. Also published there: infoksa@alteiafund.com. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
     }
   ],
   "city": "Abu Dhabi",
@@ -25,6 +31,17 @@
       "role": "unknown",
       "source": "UAE web enrichment 2026-09-24: adgm.com register, alteiafund.com (2026-09-24)",
       "title": "approved persons per ADGM register"
+    },
+    {
+      "email": "contact@alteiafund.com",
+      "language": null,
+      "linkedin": null,
+      "name": "Alteia Investment Management Ltd — general enquiries",
+      "notes": null,
+      "phone": null,
+      "role": "unknown",
+      "source": "Email published on https://alteiafund.com/contact-us/",
+      "title": "General enquiries"
     }
   ],
   "country": "UAE",
@@ -35,8 +52,8 @@
     "reasoning": "Fit 50/60: priority segment fund_manager (20) + priority market UAE (15) + manages third-party money — FSRA-authorised for Managing A Collective Investment Fund (10) + regulated by FSRA (ADGM) (5). Trigger 0/25: licence granted 2024-03-05, too long ago to count as a trigger. Access 0/15: no contact route published (0). Scored automatically from the FSRA public register of financial firms (ADGM) at first sighting. Fit points are awarded only where the register itself states the fact; anything it is silent on scores zero rather than being assumed. Enrich before outreach.",
     "score": 50
   },
-  "has_contact_route": false,
-  "has_email": false,
+  "has_contact_route": true,
+  "has_email": true,
   "has_linkedin": false,
   "has_phone": false,
   "legal_name": null,
@@ -70,6 +87,6 @@
     "fsra"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://alteiafund.com"
 }

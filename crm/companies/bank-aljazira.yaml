@@ -28,8 +28,17 @@ tags:
 - saudi-arabia
 - sama
 created: '2026-09-25'
-updated: '2026-09-25'
-contacts: []
+updated: '2026-09-28'
+contacts:
+- name: Bank AlJazira — general enquiries
+  title: General enquiries
+  role: unknown
+  email: call_center_supervisor@aljazirabank.com.sa
+  phone: '+966126098881'
+  linkedin: null
+  language: null
+  notes: null
+  source: Phone published on https://www.aljazirabank.com.sa/en-us/ · Email published on https://www.aljazirabank.com.sa/en-us/Bank/ContactUs
 fit:
   score: 43
   reasoning: 'Fit 40/60: priority segment bank (20) + priority market Saudi Arabia (15) + regulated by
@@ -46,4 +55,13 @@ activities:
     45, Local Banks. Detected by the automated register diff; every field here is as the register publishes
     it and nothing has been inferred. Not yet researched or enriched.
   link: https://www.sama.gov.sa/en-US/supervision/licenseentities/pages/default.aspx
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://www.aljazirabank.com.sa/en-us/, https://www.aljazirabank.com.sa/en-us/Bank/ContactUs,
+    https://www.aljazirabank.com.sa/en-us/Bank/ContactUs/Risks-of-Banking-Products, https://www.aljazirabank.com.sa/en-us/Bank/ContactUs/Visit-Us-Branch-and-ATM.
+    Applied phone +966126098881, email call_center_supervisor@aljazirabank.com.sa (personal-looking; no
+    role address published). Also published there: radi@aljazirabank.com.sa, shakwa@aljazirabank.com.sa.
+    Every address here was printed on the firm''s own site and transcribed, never constructed — challenge
+    any of it against the page it came from.'
+  link: null
 next_action: null

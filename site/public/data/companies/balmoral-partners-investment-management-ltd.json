@@ -11,10 +11,28 @@
       "link": null,
       "summary": "Open-web enrichment sweep. Applied: website https://balmoral-im.com. Evidence: adgm.com register, prnewswire.com (2026-09-24). Every value was transcribed from a published source — nothing was constructed from a domain.",
       "type": "research"
+    },
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://www.balmoral-im.com/, https://www.balmoral-im.com/contact-us, https://www.balmoral-im.com/about-us. Applied email info@balmoral-im.com. Also published there: ir@balmoral-im.com. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
     }
   ],
   "city": "Abu Dhabi",
-  "contacts": [],
+  "contacts": [
+    {
+      "email": "info@balmoral-im.com",
+      "language": null,
+      "linkedin": null,
+      "name": "Balmoral Partners Investment Management Ltd — general enquiries",
+      "notes": null,
+      "phone": null,
+      "role": "unknown",
+      "source": "Email published on https://www.balmoral-im.com/contact-us",
+      "title": "General enquiries"
+    }
+  ],
   "country": "UAE",
   "created": "2026-09-22",
   "description": null,
@@ -23,8 +41,8 @@
     "reasoning": "Fit 50/60: priority segment fund_manager (20) + priority market UAE (15) + manages third-party money — FSRA-authorised for Managing A Collective Investment Fund (10) + regulated by FSRA (ADGM) (5). Trigger 0/25: licence granted 2024-08-30, too long ago to count as a trigger. Access 0/15: no contact route published (0). Scored automatically from the FSRA public register of financial firms (ADGM) at first sighting. Fit points are awarded only where the register itself states the fact; anything it is silent on scores zero rather than being assumed. Enrich before outreach.",
     "score": 50
   },
-  "has_contact_route": false,
-  "has_email": false,
+  "has_contact_route": true,
+  "has_email": true,
   "has_linkedin": false,
   "has_phone": false,
   "legal_name": null,
@@ -58,6 +76,6 @@
     "fsra"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://balmoral-im.com"
 }

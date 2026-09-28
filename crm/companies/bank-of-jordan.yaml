@@ -28,8 +28,17 @@ tags:
 - saudi-arabia
 - sama
 created: '2026-09-25'
-updated: '2026-09-25'
-contacts: []
+updated: '2026-09-28'
+contacts:
+- name: Bank of Jordan — general enquiries
+  title: General enquiries
+  role: unknown
+  email: info@bankofjordansyria.com
+  phone: '+966112036799'
+  linkedin: null
+  language: null
+  notes: null
+  source: Email published on https://bankofjordan.com/en/contact-info · Phone published on https://bankofjordan.com/en/contact-info
 fit:
   score: 43
   reasoning: 'Fit 40/60: priority segment bank (20) + priority market Saudi Arabia (15) + regulated by
@@ -46,4 +55,12 @@ activities:
     70, Foreign Bank Branches. Detected by the automated register diff; every field here is as the register
     publishes it and nothing has been inferred. Not yet researched or enriched.
   link: https://www.sama.gov.sa/en-US/supervision/licenseentities/pages/default.aspx
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://bankofjordan.com/en, https://bankofjordan.com/en/cards/contactless,
+    https://bankofjordan.com/en/contact-info, https://bankofjordan.com/en/about-boj-csr. Applied email
+    info@bankofjordansyria.com, phone +966112036799. Also published there: boj@bankofjordan.com.jo, boj@bankofjordan.com.ps,
+    businesscenter@bankofjordan.com.jo. Every address here was printed on the firm''s own site and transcribed,
+    never constructed — challenge any of it against the page it came from.'
+  link: null
 next_action: null

@@ -17,6 +17,12 @@
       "link": null,
       "summary": "Open-web enrichment sweep. Applied: website https://arolla.ae; contact Geetanjali Sharma. Evidence: arolla.ae, adgm.com register (2026-09-24). Every value was transcribed from a published source — nothing was constructed from a domain.",
       "type": "research"
+    },
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://www.arolla.ae/, https://www.arolla.ae/contact/, https://www.arolla.ae/service/, https://www.arolla.ae/about/. Applied email info@arolla.ae, phone +97128124231. Also published there: info@arolla.aee. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
     }
   ],
   "city": "Abu Dhabi",
@@ -31,6 +37,17 @@
       "role": "unknown",
       "source": "UAE web enrichment 2026-09-24: arolla.ae, adgm.com register (2026-09-24)",
       "title": "per search snippet - role not fully clear"
+    },
+    {
+      "email": "info@arolla.ae",
+      "language": null,
+      "linkedin": null,
+      "name": "Arolla Finance Limited — general enquiries",
+      "notes": null,
+      "phone": "+97128124231",
+      "role": "unknown",
+      "source": "Email published on https://www.arolla.ae/ · Phone published on https://www.arolla.ae/",
+      "title": "General enquiries"
     }
   ],
   "country": "UAE",
@@ -41,10 +58,10 @@
     "reasoning": "Fit 50/60: priority segment asset_manager (20) + priority market UAE (15) + manages third-party money — FSRA-authorised for Managing Assets (10) + regulated by FSRA (ADGM) (5). Trigger 12/25: licence granted 2025-08-20, still early-stage but not brand new (12). Access 0/15: no contact route published (0). Scored automatically from the FSRA public register of financial firms (ADGM) at first sighting. Fit points are awarded only where the register itself states the fact; anything it is silent on scores zero rather than being assumed. Enrich before outreach.",
     "score": 62
   },
-  "has_contact_route": false,
-  "has_email": false,
+  "has_contact_route": true,
+  "has_email": true,
   "has_linkedin": false,
-  "has_phone": false,
+  "has_phone": true,
   "legal_name": "Arolla Finance Limited",
   "linkedin": null,
   "name": "Arolla Finance Limited",
@@ -76,6 +93,6 @@
     "fsra"
   ],
   "trigger": "licence granted 2025-08-20, still early-stage but not brand new (12)",
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://arolla.ae"
 }

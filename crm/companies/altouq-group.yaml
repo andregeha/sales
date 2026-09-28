@@ -28,7 +28,7 @@ tags:
 - saudi
 - promoted-from-candidate
 created: '2026-09-24'
-updated: '2026-09-24'
+updated: '2026-09-28'
 contacts:
 - name: AbdulMohsen AlTouq
   title: Chief Executive Officer
@@ -48,9 +48,24 @@ contacts:
   language: en
   notes: Named in public sources. No contact detail was published and none is guessed.
   source: 'Public-source research 2026-09-24: Family Capital profile, 2017'
+- name: AlTouq Group — general enquiries
+  title: General enquiries
+  role: unknown
+  email: admin@altouq.com
+  phone: '+966114770688'
+  linkedin: null
+  language: null
+  notes: null
+  source: Email published on https://altouq.com/ · Phone published on https://altouq.com/
 fit:
   score: null
   reasoning: null
   disqualified_reason: null
-activities: []
+activities:
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://altouq.com/. Applied email admin@altouq.com, phone +966114770688.
+    Every address here was printed on the firm''s own site and transcribed, never constructed — challenge
+    any of it against the page it came from.'
+  link: null
 next_action: null

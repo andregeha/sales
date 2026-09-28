@@ -25,11 +25,27 @@ tags:
 - uae
 - promoted-from-candidate
 created: '2026-09-24'
-updated: '2026-09-24'
-contacts: []
+updated: '2026-09-28'
+contacts:
+- name: McFaddens & Co (UAE) — general enquiries
+  title: General enquiries
+  role: unknown
+  email: info@mcfaddensandco.com
+  phone: null
+  linkedin: null
+  language: null
+  notes: null
+  source: Email published on https://mcfaddensandco.com/contact-us/
 fit:
   score: null
   reasoning: null
   disqualified_reason: null
-activities: []
+activities:
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://mcfaddensandco.com/, https://mcfaddensandco.com/contact-us/,
+    https://mcfaddensandco.com/about-us/, https://mcfaddensandco.com/our-services/legal/. Applied email
+    info@mcfaddensandco.com. Every address here was printed on the firm''s own site and transcribed, never
+    constructed — challenge any of it against the page it came from.'
+  link: null
 next_action: null

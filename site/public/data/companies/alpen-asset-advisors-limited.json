@@ -17,19 +17,25 @@
       "link": null,
       "summary": "Open-web enrichment sweep. Applied: website https://alpenassetadvisors.com. Evidence: alpenassetadvisors.com/about.html (fetched 2026-09-24). Every value was transcribed from a published source — nothing was constructed from a domain.",
       "type": "research"
+    },
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://alpenassetadvisors.com, https://alpenassetadvisors.com/contact.html, https://alpenassetadvisors.com/our-team.html, https://alpenassetadvisors.com/discretionary-portfolio-management.html. Applied email info@alpenadvisors.com. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
     }
   ],
   "city": "Dubai",
   "contacts": [
     {
-      "email": null,
+      "email": "info@alpenadvisors.com",
       "language": "en",
       "linkedin": null,
       "name": "Alpen Asset Advisors Limited — switchboard (register-published)",
       "notes": "Telephone number as published by the DFSA on its own public register — not a guessed number and not an individual's line. Use it to reach a named person, not as the first touch itself.",
       "phone": "971 4 363 4300",
       "role": "unknown",
-      "source": "DFSA public register, https://www.dfsa.ae/public-register/firms/alpen-asset-advisors-limited",
+      "source": "DFSA public register, https://www.dfsa.ae/public-register/firms/alpen-asset-advisors-limited · Email published on https://alpenassetadvisors.com/contact.html",
       "title": "General enquiries"
     }
   ],
@@ -42,7 +48,7 @@
     "score": 53
   },
   "has_contact_route": true,
-  "has_email": false,
+  "has_email": true,
   "has_linkedin": false,
   "has_phone": true,
   "legal_name": "Alpen Asset Advisors Limited",
@@ -73,6 +79,6 @@
     "asset-manager"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://alpenassetadvisors.com"
 }

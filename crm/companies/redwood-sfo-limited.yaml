@@ -28,7 +28,7 @@ tags:
 - difc
 - promoted-from-candidate
 created: '2026-09-24'
-updated: '2026-09-24'
+updated: '2026-09-28'
 contacts:
 - name: Shafiq Ahmed
   title: null
@@ -41,9 +41,24 @@ contacts:
     and none is guessed.
   source: 'Public-source verification 2026-09-24: LinkedIn profile titled ''Redwood SFO Limited''; role
     not stated in the source and deliberately not inferred'
+- name: Redwood SFO Limited — general enquiries
+  title: General enquiries
+  role: unknown
+  email: info@redwood.ae
+  phone: null
+  linkedin: null
+  language: null
+  notes: null
+  source: Email published on https://www.redwoodsfo.ae/
 fit:
   score: null
   reasoning: null
   disqualified_reason: null
-activities: []
+activities:
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://www.redwoodsfo.ae/, https://www.redwoodsfo.ae/. Applied
+    email info@redwood.ae. Every address here was printed on the firm''s own site and transcribed, never
+    constructed — challenge any of it against the page it came from.'
+  link: null
 next_action: null

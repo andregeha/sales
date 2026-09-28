@@ -28,8 +28,17 @@ tags:
 - saudi-arabia
 - sama
 created: '2026-09-25'
-updated: '2026-09-25'
-contacts: []
+updated: '2026-09-28'
+contacts:
+- name: Deutsche Bank — general enquiries
+  title: General enquiries
+  role: unknown
+  email: deutsche.bank@db.com
+  phone: null
+  linkedin: null
+  language: null
+  notes: null
+  source: Email published on https://www.db.com/contact
 fit:
   score: 43
   reasoning: 'Fit 40/60: priority segment bank (20) + priority market Saudi Arabia (15) + regulated by
@@ -46,4 +55,12 @@ activities:
     52, Foreign Bank Branches. Detected by the automated register diff; every field here is as the register
     publishes it and nothing has been inferred. Not yet researched or enriched.
   link: https://www.sama.gov.sa/en-US/supervision/licenseentities/pages/default.aspx
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://www.db.com/index?language_id=1&kid=index-e-htm.redirect-en.shortcut,
+    https://www.db.com/contact, https://www.db.com/contact?language_id=1, https://www.db.com/who-we-are/global-network/addresses-and-contact.
+    Applied email deutsche.bank@db.com (personal-looking; no role address published). Every address here
+    was printed on the firm''s own site and transcribed, never constructed — challenge any of it against
+    the page it came from.'
+  link: null
 next_action: null

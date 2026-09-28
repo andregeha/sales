@@ -26,13 +26,13 @@ tags:
 - new-licence
 - asset-manager
 created: '2026-09-22'
-updated: '2026-09-25'
+updated: '2026-09-28'
 contacts:
 - name: Asanga Capital Limited — switchboard (register-published)
   title: General enquiries
   role: unknown
-  email: null
-  phone: null
+  email: info@moneyflow.com
+  phone: '+97143751916'
   linkedin: null
   language: en
   notes: 'Telephone number as published by the DFSA on its own public register — not a guessed number
@@ -40,7 +40,8 @@ contacts:
     non-telephone value (''Date of Licence'') had been stored here as a phone number — the DFSA detail
     parser captured the NEXT FIELD''S LABEL because this firm publishes no telephone at all. Removed:
     the firm has no published number, which is a fact, not a gap to fill.'
-  source: DFSA public register, https://www.dfsa.ae/public-register/firms/asanga-capital-limited
+  source: DFSA public register, https://www.dfsa.ae/public-register/firms/asanga-capital-limited · Email
+    published on https://asanga-capital.com · Phone published on https://asanga-capital.com
 fit:
   score: 53
   reasoning: 'Fit 50/60: priority segment asset_manager (20) + priority market UAE (15) + manages third-party
@@ -78,5 +79,12 @@ activities:
   summary: Removed a corrupted telephone value left by a parser bug. The DFSA page renders label/value
     pairs, and a firm with no telephone collapses so that the next label sits where the number should
     be. These records had been counting as reachable when they are not.
+  link: null
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://asanga-capital.com, https://asanga-capital.com/contact-us/,
+    https://asanga-capital.com/our-team/, https://asanga-capital.com/bespoke-asset-management/. Applied
+    email info@moneyflow.com, phone +97143751916. Every address here was printed on the firm''s own site
+    and transcribed, never constructed — challenge any of it against the page it came from.'
   link: null
 next_action: null

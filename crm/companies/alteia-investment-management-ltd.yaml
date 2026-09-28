@@ -29,7 +29,7 @@ tags:
 - adgm
 - fsra
 created: '2026-09-22'
-updated: '2026-09-24'
+updated: '2026-09-28'
 contacts:
 - name: Mariam Ballaith
   title: approved persons per ADGM register
@@ -41,6 +41,15 @@ contacts:
   notes: Named on the firm's own site or a cited public source during the 2026-09-24 web sweep. No personal
     contact detail was published and none is guessed.
   source: 'UAE web enrichment 2026-09-24: adgm.com register, alteiafund.com (2026-09-24)'
+- name: Alteia Investment Management Ltd — general enquiries
+  title: General enquiries
+  role: unknown
+  email: contact@alteiafund.com
+  phone: null
+  linkedin: null
+  language: null
+  notes: null
+  source: Email published on https://alteiafund.com/contact-us/
 fit:
   score: 50
   reasoning: 'Fit 50/60: priority segment fund_manager (20) + priority market UAE (15) + manages third-party
@@ -64,5 +73,12 @@ activities:
   summary: 'Open-web enrichment sweep. Applied: website https://alteiafund.com; contact Mariam Ballaith.
     Evidence: adgm.com register, alteiafund.com (2026-09-24). Every value was transcribed from a published
     source — nothing was constructed from a domain.'
+  link: null
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://alteiafund.com, https://alteiafund.com/contact-us/, https://alteiafund.com/about/,
+    https://alteiafund.com/about/. Applied email contact@alteiafund.com. Also published there: infoksa@alteiafund.com.
+    Every address here was printed on the firm''s own site and transcribed, never constructed — challenge
+    any of it against the page it came from.'
   link: null
 next_action: null

@@ -28,7 +28,7 @@ tags:
 - saudi
 - promoted-from-candidate
 created: '2026-09-24'
-updated: '2026-09-24'
+updated: '2026-09-28'
 contacts:
 - name: Saad AlGheriri
   title: Chief Executive Officer
@@ -57,9 +57,25 @@ contacts:
   language: en
   notes: Named in public sources. No contact detail was published and none is guessed.
   source: 'Public-source research 2026-09-24: Firm''s own team page'
+- name: AlRajhi Partners — general enquiries
+  title: General enquiries
+  role: unknown
+  email: info@alrajhi-partners.com
+  phone: '+966112214000'
+  linkedin: null
+  language: null
+  notes: null
+  source: Email published on https://alrajhi-partners.com/ · Phone published on https://alrajhi-partners.com/
 fit:
   score: null
   reasoning: null
   disqualified_reason: null
-activities: []
+activities:
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://alrajhi-partners.com/, https://alrajhi-partners.com/,
+    https://alrajhi-partners.com/our-team/. Applied email info@alrajhi-partners.com, phone +966112214000.
+    Every address here was printed on the firm''s own site and transcribed, never constructed — challenge
+    any of it against the page it came from.'
+  link: null
 next_action: null

@@ -28,6 +28,10 @@
     "result": "unreachable",
     "why": "unreachable: [Errno 11001] getaddrinfo failed"
   },
+  "76columbus-family-office": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
   "8f-asset-management-middle-east-limited": {
     "date": "2026-09-23",
     "emails": 2,
@@ -44,6 +48,16 @@
     "date": "2026-09-23",
     "result": "unreachable",
     "why": "unreachable: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1020)"
+  },
+  "abbey-road-investment-group": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 1,
+    "result": "read"
+  },
+  "ac-limited": {
+    "date": "2026-09-28",
+    "result": "nothing published"
   },
   "access-capital-partners": {
     "date": "2026-09-23",
@@ -86,6 +100,14 @@
     "phones": 1,
     "result": "read"
   },
+  "ads-investment-solutions-limited": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "advani-family-office": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
   "advenis-real-estate-investment-management": {
     "date": "2026-09-23",
     "emails": 1,
@@ -113,6 +135,11 @@
     "result": "unreachable",
     "why": "unreachable: [Errno 11001] getaddrinfo failed"
   },
+  "africap-middle-east-limited": {
+    "date": "2026-09-28",
+    "result": "unreachable",
+    "why": "unreachable: [Errno 11001] getaddrinfo failed"
+  },
   "africinvest-europe": {
     "date": "2026-09-23",
     "emails": 2,
@@ -136,11 +163,39 @@
     "phones": 0,
     "result": "read"
   },
+  "al-habtoor-investment-llc": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "al-kabir-private-family-office": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "al-majid-investment-co-l-l-c": {
+    "date": "2026-09-28",
+    "emails": 0,
+    "phones": 1,
+    "result": "read"
+  },
   "al-muhaidib-investment-office": {
     "date": "2026-09-23",
     "emails": 1,
     "phones": 6,
     "result": "read"
+  },
+  "al-rajhi-bank": {
+    "date": "2026-09-28",
+    "emails": 2,
+    "phones": 0,
+    "result": "read"
+  },
+  "alajlan-family-office": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "alarabi-investments-limited": {
+    "date": "2026-09-28",
+    "result": "nothing published"
   },
   "alba-infra-partners": {
     "date": "2026-09-23",
@@ -154,10 +209,20 @@
     "phones": 0,
     "result": "read"
   },
+  "alben-capital-ltd": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
   "alderan": {
     "date": "2026-09-23",
     "emails": 3,
     "phones": 1,
+    "result": "read"
+  },
+  "alinma-bank": {
+    "date": "2026-09-28",
+    "emails": 2,
+    "phones": 0,
     "result": "read"
   },
   "alkhabeer-capital": {
@@ -172,14 +237,38 @@
     "phones": 0,
     "result": "read"
   },
+  "almulla-capital": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 2,
+    "result": "read"
+  },
   "aloe-private-equity": {
     "date": "2026-09-23",
     "result": "nothing published"
+  },
+  "alpen-asset-advisors-limited": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 1,
+    "result": "read"
+  },
+  "alrajhi-partners": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 1,
+    "result": "read"
   },
   "altaroc-partners-sas": {
     "date": "2026-09-23",
     "emails": 4,
     "phones": 18,
+    "result": "read"
+  },
+  "alteia-investment-management-ltd": {
+    "date": "2026-09-28",
+    "emails": 2,
+    "phones": 0,
     "result": "read"
   },
   "alter-equity-sas": {
@@ -204,6 +293,12 @@
     "date": "2026-09-23",
     "result": "nothing published"
   },
+  "altouq-group": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 1,
+    "result": "read"
+  },
   "alven-capital-partners": {
     "date": "2026-09-23",
     "emails": 1,
@@ -227,6 +322,10 @@
     "emails": 0,
     "phones": 1,
     "result": "read"
+  },
+  "amicorp-capital-difc-ltd": {
+    "date": "2026-09-28",
+    "result": "nothing published"
   },
   "amiral-gestion": {
     "date": "2026-09-23",
@@ -262,6 +361,14 @@
     "phones": 0,
     "result": "read"
   },
+  "apeiron-investment-group-mena": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "apex-fund-services-dubai-limited": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
   "apicil-asset-management": {
     "date": "2026-09-23",
     "result": "unreachable",
@@ -272,6 +379,17 @@
     "emails": 2,
     "phones": 0,
     "result": "read"
+  },
+  "arab-national-bank-anb": {
+    "date": "2026-09-28",
+    "emails": 5,
+    "phones": 6,
+    "result": "read"
+  },
+  "aramid-capital-limited": {
+    "date": "2026-09-28",
+    "result": "unreachable",
+    "why": "unreachable: The read operation timed out"
   },
   "ardian-france": {
     "date": "2026-09-23",
@@ -309,10 +427,22 @@
     "phones": 1,
     "result": "read"
   },
+  "arolla-finance-limited": {
+    "date": "2026-09-28",
+    "emails": 2,
+    "phones": 1,
+    "result": "read"
+  },
   "aroxys": {
     "date": "2026-09-23",
     "emails": 1,
     "phones": 0,
+    "result": "read"
+  },
+  "arp-global-capital-limited": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 1,
     "result": "read"
   },
   "arqaam-capital-financial-ksa": {
@@ -321,11 +451,44 @@
     "phones": 0,
     "result": "read"
   },
+  "arx-financial-engineering-limited": {
+    "date": "2026-09-28",
+    "result": "unreachable",
+    "why": "unreachable: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'arxfe.com'. (_ssl.c:1020)"
+  },
+  "arzan-investment-management-difc-limited": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "asanga-capital-limited": {
+    "date": "2026-09-28",
+    "emails": 2,
+    "phones": 1,
+    "result": "read"
+  },
+  "asb-capital-limited": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "ascent-fund-services-difc-ltd": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "asia-research-capital-management-difc-limited": {
+    "date": "2026-09-28",
+    "emails": 2,
+    "phones": 0,
+    "result": "read"
+  },
   "asset-management-data-governance-amdg": {
     "date": "2026-09-23",
     "emails": 1,
     "phones": 0,
     "result": "read"
+  },
+  "aster-capital-management-difc-limited": {
+    "date": "2026-09-28",
+    "result": "nothing published"
   },
   "aster-capital-partners-sas": {
     "date": "2026-09-23",
@@ -426,16 +589,42 @@
     "phones": 0,
     "result": "read"
   },
+  "badwa-capital-limited": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "balmoral-partners-investment-management-ltd": {
+    "date": "2026-09-28",
+    "emails": 4,
+    "phones": 0,
+    "result": "read"
+  },
   "balzac-reim": {
     "date": "2026-09-23",
     "emails": 2,
     "phones": 2,
     "result": "read"
   },
+  "bank-albilad": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "bank-aljazira": {
+    "date": "2026-09-28",
+    "emails": 4,
+    "phones": 3,
+    "result": "read"
+  },
   "bank-of-beirut": {
     "date": "2026-09-23",
     "result": "unreachable",
     "why": "HTTP 403"
+  },
+  "bank-of-jordan": {
+    "date": "2026-09-28",
+    "emails": 4,
+    "phones": 1,
+    "result": "read"
   },
   "bankmed": {
     "date": "2026-09-23",
@@ -447,6 +636,12 @@
     "date": "2026-09-23",
     "result": "declined",
     "why": "robots.txt disallows"
+  },
+  "banque-saudi-fransi-bsf": {
+    "date": "2026-09-28",
+    "emails": 0,
+    "phones": 3,
+    "result": "read"
   },
   "bbac": {
     "date": "2026-09-23",
@@ -503,6 +698,12 @@
     "date": "2026-09-23",
     "emails": 4,
     "phones": 4,
+    "result": "read"
+  },
+  "boschen-family-office": {
+    "date": "2026-09-28",
+    "emails": 5,
+    "phones": 0,
     "result": "read"
   },
   "byblos-bank": {
@@ -734,6 +935,18 @@
     "phones": 0,
     "result": "read"
   },
+  "d360-bank": {
+    "date": "2026-09-28",
+    "emails": 0,
+    "phones": 2,
+    "result": "read"
+  },
+  "daher-investments": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 0,
+    "result": "read"
+  },
   "daphni": {
     "date": "2026-09-23",
     "result": "nothing published"
@@ -782,6 +995,12 @@
     "date": "2026-09-23",
     "emails": 5,
     "phones": 1,
+    "result": "read"
+  },
+  "deutsche-bank": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 0,
     "result": "read"
   },
   "divio-capital": {
@@ -856,6 +1075,11 @@
   "ellipsis-asset-management": {
     "date": "2026-09-23",
     "result": "nothing published"
+  },
+  "emirates-nbd": {
+    "date": "2026-09-28",
+    "result": "unreachable",
+    "why": "HTTP 403"
   },
   "emz-partners": {
     "date": "2026-09-23",
@@ -1173,6 +1397,12 @@
     "phones": 1,
     "result": "read"
   },
+  "gulf-international-bank-saudi-arabia-gib-sa": {
+    "date": "2026-09-28",
+    "emails": 0,
+    "phones": 1,
+    "result": "read"
+  },
   "gutenberg-finance": {
     "date": "2026-09-23",
     "result": "unreachable",
@@ -1275,6 +1505,10 @@
     "phones": 0,
     "result": "read"
   },
+  "industrial-and-commercial-bank-of-china-icbc": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
   "infravia-capital-partners": {
     "date": "2026-09-23",
     "emails": 0,
@@ -1317,6 +1551,12 @@
     "date": "2026-09-23",
     "result": "nothing published"
   },
+  "investment-trading-group-llc-itg": {
+    "date": "2026-09-28",
+    "emails": 0,
+    "phones": 2,
+    "result": "read"
+  },
   "iq-eq-management": {
     "date": "2026-09-23",
     "emails": 0,
@@ -1355,6 +1595,12 @@
   "ixo-private-equity": {
     "date": "2026-09-23",
     "result": "nothing published"
+  },
+  "j-p-morgan-chase-n-a": {
+    "date": "2026-09-28",
+    "emails": 3,
+    "phones": 3,
+    "result": "read"
   },
   "janngo-capital-partners": {
     "date": "2026-09-23",
@@ -1541,6 +1787,12 @@
     "date": "2026-09-23",
     "result": "nothing published"
   },
+  "majd-investment": {
+    "date": "2026-09-28",
+    "emails": 0,
+    "phones": 1,
+    "result": "read"
+  },
   "mandarine-gestion": {
     "date": "2026-09-23",
     "result": "nothing published"
@@ -1555,6 +1807,12 @@
     "date": "2026-09-23",
     "emails": 1,
     "phones": 0,
+    "result": "read"
+  },
+  "masic-mohammed-i-alsubeaei-sons-investment-company": {
+    "date": "2026-09-28",
+    "emails": 0,
+    "phones": 1,
     "result": "read"
   },
   "mata-capital-im": {
@@ -1576,6 +1834,12 @@
   "mca-finance": {
     "date": "2026-09-23",
     "result": "nothing published"
+  },
+  "mcfaddens-co-uae": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 0,
+    "result": "read"
   },
   "meanings-capital-partners": {
     "date": "2026-09-23",
@@ -1688,6 +1952,10 @@
     "phones": 1,
     "result": "read"
   },
+  "muscat-bank": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
   "musharaka-capital": {
     "date": "2026-09-23",
     "emails": 1,
@@ -1709,6 +1977,32 @@
     "date": "2026-09-23",
     "result": "unreachable",
     "why": "HTTP 403"
+  },
+  "national-bank-of-bahrain-nbb": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "national-bank-of-egypt": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
+  "national-bank-of-iraq": {
+    "date": "2026-09-28",
+    "emails": 3,
+    "phones": 2,
+    "result": "read"
+  },
+  "national-bank-of-kuwait-nbk": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 1,
+    "result": "read"
+  },
+  "national-bank-of-pakistan-nbp": {
+    "date": "2026-09-28",
+    "emails": 3,
+    "phones": 0,
+    "result": "read"
   },
   "naxicap-partners": {
     "date": "2026-09-23",
@@ -1813,6 +2107,12 @@
     "date": "2026-09-23",
     "emails": 3,
     "phones": 0,
+    "result": "read"
+  },
+  "onyx-blue-capital-ltd": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 1,
     "result": "read"
   },
   "opale-capital": {
@@ -1925,6 +2225,12 @@
     "date": "2026-09-23",
     "result": "nothing published"
   },
+  "pharos-mfo": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 1,
+    "result": "read"
+  },
   "philippe-hottinguer-gestion-groupe-philippe-hottinguer": {
     "date": "2026-09-23",
     "result": "unreachable",
@@ -2007,6 +2313,16 @@
     "phones": 1,
     "result": "read"
   },
+  "pt-bank-syariah-indonesia-tbk": {
+    "date": "2026-09-28",
+    "result": "unreachable",
+    "why": "HTTP 302"
+  },
+  "qatar-national-bank-qnb": {
+    "date": "2026-09-28",
+    "result": "unreachable",
+    "why": "HTTP 403"
+  },
   "quaero-capital-france-sas": {
     "date": "2026-09-23",
     "result": "unreachable",
@@ -2058,6 +2374,12 @@
     "phones": 1,
     "result": "read"
   },
+  "redwood-sfo-limited": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 0,
+    "result": "read"
+  },
   "revaia": {
     "date": "2026-09-23",
     "result": "nothing published"
@@ -2085,6 +2407,17 @@
     "emails": 2,
     "phones": 2,
     "result": "read"
+  },
+  "riyad-bank": {
+    "date": "2026-09-28",
+    "emails": 2,
+    "phones": 4,
+    "result": "read"
+  },
+  "robomarkets-financial-brokerage-l-l-c": {
+    "date": "2026-09-28",
+    "result": "unreachable",
+    "why": "unreachable: [Errno 11001] getaddrinfo failed"
   },
   "roce-capital-sas": {
     "date": "2026-09-23",
@@ -2115,6 +2448,23 @@
     "phones": 4,
     "result": "read"
   },
+  "saudi-awwal-bank-sab": {
+    "date": "2026-09-28",
+    "emails": 0,
+    "phones": 1,
+    "result": "read"
+  },
+  "saudi-investment-bank": {
+    "date": "2026-09-28",
+    "emails": 0,
+    "phones": 1,
+    "result": "read"
+  },
+  "saudi-national-bank-snb": {
+    "date": "2026-09-28",
+    "result": "unreachable",
+    "why": "unreachable: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1020)"
+  },
   "sb2f-gestion-privee": {
     "date": "2026-09-23",
     "emails": 2,
@@ -2124,6 +2474,12 @@
   "sedco-capital": {
     "date": "2026-09-23",
     "emails": 1,
+    "phones": 1,
+    "result": "read"
+  },
+  "seddiqi-sons-investment-l-l-c": {
+    "date": "2026-09-28",
+    "emails": 0,
     "phones": 1,
     "result": "read"
   },
@@ -2220,6 +2576,12 @@
     "phones": 0,
     "result": "read"
   },
+  "sohar-international-bank": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 0,
+    "result": "read"
+  },
   "solutions-d-epargne-et-d-assurance-sea": {
     "date": "2026-09-23",
     "result": "unreachable",
@@ -2249,6 +2611,17 @@
     "date": "2026-09-23",
     "emails": 1,
     "phones": 1,
+    "result": "read"
+  },
+  "stc-bank": {
+    "date": "2026-09-28",
+    "result": "unreachable",
+    "why": "unreachable: _ssl.c:1003: The handshake operation timed out"
+  },
+  "stonegate-capital-uae": {
+    "date": "2026-09-28",
+    "emails": 1,
+    "phones": 0,
     "result": "read"
   },
   "sulaiman-alrajhi-holding-financial-investments": {
@@ -2289,6 +2662,10 @@
     "phones": 2,
     "result": "read"
   },
+  "t-c-ziraat-bankasi-a-s": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
   "talence-patrival": {
     "date": "2026-09-23",
     "emails": 1,
@@ -2315,6 +2692,10 @@
     "result": "unreachable",
     "why": "HTTP 403"
   },
+  "the-kef-company-limited": {
+    "date": "2026-09-28",
+    "result": "nothing published"
+  },
   "theoreim": {
     "date": "2026-09-23",
     "emails": 4,
@@ -2334,6 +2715,11 @@
     "emails": 0,
     "phones": 1,
     "result": "read"
+  },
+  "trade-bank-of-iraq": {
+    "date": "2026-09-28",
+    "result": "unreachable",
+    "why": "HTTP 522"
   },
   "trail-management": {
     "date": "2026-09-23",
@@ -2380,6 +2766,10 @@
     "date": "2026-09-23",
     "result": "unreachable",
     "why": "unexpected InvalidURL: URL can't contain control characters. 'En cours de création' (found at least ' ')"
+  },
+  "ubs-ag": {
+    "date": "2026-09-28",
+    "result": "nothing published"
   },
   "ubs-la-maison-de-gestion": {
     "date": "2026-09-23",
@@ -2453,6 +2843,12 @@
   },
   "verto": {
     "date": "2026-09-23",
+    "emails": 1,
+    "phones": 0,
+    "result": "read"
+  },
+  "vivium-holding": {
+    "date": "2026-09-28",
     "emails": 1,
     "phones": 0,
     "result": "read"

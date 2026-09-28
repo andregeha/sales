@@ -1,7 +1,26 @@
 {
-  "activities": [],
+  "activities": [
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://almullacapital.com/, https://almullacapital.com/contact-forms/, https://almullacapital.com/contact-us/, https://almullacapital.com/who-we-are/. Applied email info@almullacapital.com, phone +97142366266. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
+    }
+  ],
   "city": "Dubai",
-  "contacts": [],
+  "contacts": [
+    {
+      "email": "info@almullacapital.com",
+      "language": null,
+      "linkedin": null,
+      "name": "Almulla Capital — general enquiries",
+      "notes": null,
+      "phone": "+97142366266",
+      "role": "unknown",
+      "source": "Email published on https://almullacapital.com/ · Phone published on https://almullacapital.com/",
+      "title": "General enquiries"
+    }
+  ],
   "country": "UAE",
   "created": "2026-09-24",
   "description": null,
@@ -10,10 +29,10 @@
     "reasoning": null,
     "score": null
   },
-  "has_contact_route": false,
-  "has_email": false,
+  "has_contact_route": true,
+  "has_email": true,
   "has_linkedin": false,
-  "has_phone": false,
+  "has_phone": true,
   "legal_name": null,
   "linkedin": null,
   "name": "Almulla Capital",
@@ -41,6 +60,6 @@
     "promoted-from-candidate"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://almullacapital.com/"
 }

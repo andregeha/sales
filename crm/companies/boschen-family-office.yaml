@@ -25,11 +25,27 @@ tags:
 - uae
 - promoted-from-candidate
 created: '2026-09-24'
-updated: '2026-09-24'
-contacts: []
+updated: '2026-09-28'
+contacts:
+- name: Boschen Family Office — general enquiries
+  title: General enquiries
+  role: unknown
+  email: info@boschen.com
+  phone: null
+  linkedin: null
+  language: null
+  notes: null
+  source: Email published on https://boschen.com/
 fit:
   score: null
   reasoning: null
   disqualified_reason: null
-activities: []
+activities:
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://boschen.com/, https://boschen.com/contact-us. Applied
+    email info@boschen.com. Also published there: finance@boschen.com, ma@boschen.com, maintenance@boschen.com,
+    rei@boschen.com. Every address here was printed on the firm''s own site and transcribed, never constructed
+    — challenge any of it against the page it came from.'
+  link: null
 next_action: null

@@ -26,11 +26,27 @@ tags:
 - uae
 - promoted-from-candidate
 created: '2026-09-24'
-updated: '2026-09-24'
-contacts: []
+updated: '2026-09-28'
+contacts:
+- name: Al Majid Investment Co. (L.L.C.) — general enquiries
+  title: General enquiries
+  role: unknown
+  email: null
+  phone: '+97142665210'
+  linkedin: null
+  language: null
+  notes: null
+  source: Phone published on https://www.al-majid.com/contact-us/
 fit:
   score: null
   reasoning: null
   disqualified_reason: null
-activities: []
+activities:
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://www.al-majid.com/, https://www.al-majid.com/contact-us/,
+    https://www.al-majid.com/about-us/our-leadership-team/, https://www.al-majid.com/. Applied phone +97142665210.
+    Every address here was printed on the firm''s own site and transcribed, never constructed — challenge
+    any of it against the page it came from.'
+  link: null
 next_action: null

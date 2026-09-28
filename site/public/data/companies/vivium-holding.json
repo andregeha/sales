@@ -1,7 +1,26 @@
 {
-  "activities": [],
+  "activities": [
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://viviumholding.com/, https://viviumholding.com/about/. Applied email info@viviumholding.com. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
+    }
+  ],
   "city": "Dubai",
-  "contacts": [],
+  "contacts": [
+    {
+      "email": "info@viviumholding.com",
+      "language": null,
+      "linkedin": null,
+      "name": "Vivium Holding — general enquiries",
+      "notes": null,
+      "phone": null,
+      "role": "unknown",
+      "source": "Email published on https://viviumholding.com/",
+      "title": "General enquiries"
+    }
+  ],
   "country": "UAE",
   "created": "2026-09-24",
   "description": null,
@@ -10,8 +29,8 @@
     "reasoning": null,
     "score": null
   },
-  "has_contact_route": false,
-  "has_email": false,
+  "has_contact_route": true,
+  "has_email": true,
   "has_linkedin": false,
   "has_phone": false,
   "legal_name": null,
@@ -41,6 +60,6 @@
     "promoted-from-candidate"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://viviumholding.com/"
 }

@@ -28,7 +28,7 @@ tags:
 - saudi
 - promoted-from-candidate
 created: '2026-09-24'
-updated: '2026-09-24'
+updated: '2026-09-28'
 contacts:
 - name: Ihsan Abbas Bafakih
   title: Chief Executive Officer
@@ -39,9 +39,24 @@ contacts:
   language: en
   notes: Named in public sources. No contact detail was published and none is guessed.
   source: 'Public-source research 2026-09-24: World Finance profile, named and quoted'
+- name: MASIC (Mohammed I. Alsubeaei & Sons Investment Company) — general enquiries
+  title: General enquiries
+  role: unknown
+  email: null
+  phone: '+966114883388'
+  linkedin: null
+  language: null
+  notes: null
+  source: Phone published on https://masic.com.sa/contact-us/
 fit:
   score: null
   reasoning: null
   disqualified_reason: null
-activities: []
+activities:
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://masic.com.sa/, https://masic.com.sa/contact-us/, https://masic.com.sa/executive-team/,
+    https://masic.com.sa/. Applied phone +966114883388. Every address here was printed on the firm''s
+    own site and transcribed, never constructed — challenge any of it against the page it came from.'
+  link: null
 next_action: null

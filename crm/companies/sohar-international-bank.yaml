@@ -28,8 +28,17 @@ tags:
 - saudi-arabia
 - sama
 created: '2026-09-25'
-updated: '2026-09-25'
-contacts: []
+updated: '2026-09-28'
+contacts:
+- name: Sohar International Bank — general enquiries
+  title: General enquiries
+  role: unknown
+  email: hongkongrepresentativeoffice@sib.om
+  phone: null
+  linkedin: null
+  language: null
+  notes: null
+  source: Email published on https://www.sib.om/hong-kong/contact-hk
 fit:
   score: 43
   reasoning: 'Fit 40/60: priority segment bank (20) + priority market Saudi Arabia (15) + regulated by
@@ -46,4 +55,11 @@ activities:
     68, Foreign Bank Branches. Detected by the automated register diff; every field here is as the register
     publishes it and nothing has been inferred. Not yet researched or enriched.
   link: https://www.sama.gov.sa/en-US/supervision/licenseentities/pages/default.aspx
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://www.sib.om/, https://www.sib.om/contact-us, https://www.sib.om/hong-kong/contact-hk,
+    https://www.sib.om/investor-relations/contact-us. Applied email hongkongrepresentativeoffice@sib.om
+    (personal-looking; no role address published). Every address here was printed on the firm''s own site
+    and transcribed, never constructed — challenge any of it against the page it came from.'
+  link: null
 next_action: null

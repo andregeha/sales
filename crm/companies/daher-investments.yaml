@@ -25,8 +25,17 @@ tags:
 - uae
 - promoted-from-candidate
 created: '2026-09-24'
-updated: '2026-09-24'
-contacts: []
+updated: '2026-09-28'
+contacts:
+- name: Daher Investments — general enquiries
+  title: General enquiries
+  role: unknown
+  email: contact@daherinvestments.com
+  phone: null
+  linkedin: null
+  language: null
+  notes: null
+  source: Email published on https://daherinvestments.com/contact
 fit:
   score: null
   reasoning: null
@@ -38,5 +47,12 @@ activities:
     Tower, the Daher family, daherinvestments.com, also trading as Daher Capital. Adds LEI 254900LCKTDSSNW2DS83
     (entity ACTIVE, registration ISSUED) and LinkedIn https://www.linkedin.com/company/daher-capital.
     Not a second record.'
+  link: null
+- date: '2026-09-28'
+  type: research
+  summary: 'Website contact sweep: read https://daherinvestments.com/, https://daherinvestments.com/contact,
+    https://daherinvestments.com/about. Applied email contact@daherinvestments.com. Every address here
+    was printed on the firm''s own site and transcribed, never constructed — challenge any of it against
+    the page it came from.'
   link: null
 next_action: null

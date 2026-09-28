@@ -1,5 +1,12 @@
 {
-  "activities": [],
+  "activities": [
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://masic.com.sa/, https://masic.com.sa/contact-us/, https://masic.com.sa/executive-team/, https://masic.com.sa/. Applied phone +966114883388. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
+    }
+  ],
   "city": "Riyadh",
   "contacts": [
     {
@@ -12,6 +19,17 @@
       "role": "unknown",
       "source": "Public-source research 2026-09-24: World Finance profile, named and quoted",
       "title": "Chief Executive Officer"
+    },
+    {
+      "email": null,
+      "language": null,
+      "linkedin": null,
+      "name": "MASIC (Mohammed I. Alsubeaei & Sons Investment Company) — general enquiries",
+      "notes": null,
+      "phone": "+966114883388",
+      "role": "unknown",
+      "source": "Phone published on https://masic.com.sa/contact-us/",
+      "title": "General enquiries"
     }
   ],
   "country": "Saudi Arabia",
@@ -22,10 +40,10 @@
     "reasoning": null,
     "score": null
   },
-  "has_contact_route": false,
+  "has_contact_route": true,
   "has_email": false,
   "has_linkedin": false,
-  "has_phone": false,
+  "has_phone": true,
   "legal_name": null,
   "linkedin": null,
   "name": "MASIC (Mohammed I. Alsubeaei & Sons Investment Company)",
@@ -53,6 +71,6 @@
     "promoted-from-candidate"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://masic.com.sa/"
 }

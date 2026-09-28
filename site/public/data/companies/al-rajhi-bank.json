@@ -5,10 +5,28 @@
       "link": "https://www.sama.gov.sa/en-US/supervision/licenseentities/pages/default.aspx",
       "summary": "Appeared as a new entry in the SAMA (Saudi Central Bank) register of licensed banks. Licence 35, Local Banks. Detected by the automated register diff; every field here is as the register publishes it and nothing has been inferred. Not yet researched or enriched.",
       "type": "research"
+    },
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://www.alrajhibank.com.sa/, https://www.alrajhibank.com.sa/Business/Cash-Management, https://www.alrajhibank.com.sa/About-alrajhi-bank, https://www.alrajhibank.com.sa/About-alrajhi-bank/Compliance. Applied email care@alrajhibank.com.sa (personal-looking; no role address published). Also published there: ecorporate@alrajhibank.com.sa. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
     }
   ],
   "city": null,
-  "contacts": [],
+  "contacts": [
+    {
+      "email": "care@alrajhibank.com.sa",
+      "language": null,
+      "linkedin": null,
+      "name": "Al Rajhi Bank — general enquiries",
+      "notes": null,
+      "phone": null,
+      "role": "unknown",
+      "source": "Email published on https://www.alrajhibank.com.sa/",
+      "title": "General enquiries"
+    }
+  ],
   "country": "Saudi Arabia",
   "created": "2026-09-25",
   "description": null,
@@ -17,8 +35,8 @@
     "reasoning": "Fit 40/60: priority segment bank (20) + priority market Saudi Arabia (15) + regulated by SAMA (Saudi Central Bank) (5). Trigger 0/25: no licence date published, so no datable trigger. Access 3/15: generic company contact published on the register (3). Scored automatically from the SAMA (Saudi Central Bank) register of licensed banks at first sighting. Fit points are awarded only where the register itself states the fact; anything it is silent on scores zero rather than being assumed. Enrich before outreach.",
     "score": 43
   },
-  "has_contact_route": false,
-  "has_email": false,
+  "has_contact_route": true,
+  "has_email": true,
   "has_linkedin": false,
   "has_phone": false,
   "legal_name": "مصرف الراجحي",
@@ -51,6 +69,6 @@
     "sama"
   ],
   "trigger": null,
-  "updated": "2026-09-25",
+  "updated": "2026-09-28",
   "website": "https://www.alrajhibank.com.sa/"
 }

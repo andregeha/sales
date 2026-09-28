@@ -37,12 +37,12 @@
     {
       "country": "Saudi Arabia",
       "total": 212,
-      "with_route": 9
+      "with_route": 30
     },
     {
       "country": "UAE",
       "total": 836,
-      "with_route": 475
+      "with_route": 492
     }
   ],
   "coverage": {

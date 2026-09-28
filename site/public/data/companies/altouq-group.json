@@ -1,5 +1,12 @@
 {
-  "activities": [],
+  "activities": [
+    {
+      "date": "2026-09-28",
+      "link": null,
+      "summary": "Website contact sweep: read https://altouq.com/. Applied email admin@altouq.com, phone +966114770688. Every address here was printed on the firm's own site and transcribed, never constructed — challenge any of it against the page it came from.",
+      "type": "research"
+    }
+  ],
   "city": "Riyadh",
   "contacts": [
     {
@@ -23,6 +30,17 @@
       "role": "unknown",
       "source": "Public-source research 2026-09-24: Family Capital profile, 2017",
       "title": "Deputy Chief Executive Officer"
+    },
+    {
+      "email": "admin@altouq.com",
+      "language": null,
+      "linkedin": null,
+      "name": "AlTouq Group — general enquiries",
+      "notes": null,
+      "phone": "+966114770688",
+      "role": "unknown",
+      "source": "Email published on https://altouq.com/ · Phone published on https://altouq.com/",
+      "title": "General enquiries"
     }
   ],
   "country": "Saudi Arabia",
@@ -33,10 +51,10 @@
     "reasoning": null,
     "score": null
   },
-  "has_contact_route": false,
-  "has_email": false,
+  "has_contact_route": true,
+  "has_email": true,
   "has_linkedin": false,
-  "has_phone": false,
+  "has_phone": true,
   "legal_name": null,
   "linkedin": null,
   "name": "AlTouq Group",
@@ -64,6 +82,6 @@
     "promoted-from-candidate"
   ],
   "trigger": null,
-  "updated": "2026-09-24",
+  "updated": "2026-09-28",
   "website": "https://altouq.com/"
 }
