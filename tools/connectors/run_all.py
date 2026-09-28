@@ -55,7 +55,7 @@ CONNECTOR_MODULES = [
 #:
 #: Deliberately excluded: `sirene_france` and `gleif_enrich`. Those are periodic sweeps over tens of
 #: thousands of rows, not daily passes, and running them here would make the daily run take hours.
-AUX_MODULES = ["multilateral_rfp"]
+AUX_MODULES = ["multilateral_rfp", "adgpg_abudhabi"]
 
 
 def _aux_summaries(mod_name: str, *, dry_run: bool) -> list[dict]:

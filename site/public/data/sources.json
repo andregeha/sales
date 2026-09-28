@@ -17,15 +17,23 @@
       {
         "count": 666,
         "date": "2026-09-23"
+      },
+      {
+        "count": 666,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 666,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-23",
+    "last_success_date": "2026-09-28",
     "latest_count": 666,
     "note": null,
     "partial": false,
     "register": "amf-france",
     "regulator": "AMF",
-    "runs_seen": 4,
+    "runs_seen": 6,
     "status": "ok"
   },
   {
@@ -46,15 +54,23 @@
       {
         "count": 36,
         "date": "2026-09-23"
+      },
+      {
+        "count": 36,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 36,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-23",
+    "last_success_date": "2026-09-28",
     "latest_count": 36,
     "note": "Partial source — reads a slice of the register, not all of it. New names are caught; disappearances are not detected.",
     "partial": true,
     "register": "cma-saudi",
     "regulator": "CMA (Saudi Arabia)",
-    "runs_seen": 4,
+    "runs_seen": 6,
     "status": "ok"
   },
   {
@@ -63,15 +79,23 @@
       {
         "count": 144,
         "date": "2026-09-25"
+      },
+      {
+        "count": 144,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 144,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-25",
+    "last_success_date": "2026-09-28",
     "latest_count": 144,
     "note": null,
     "partial": false,
     "register": "cma-saudi-xlsx",
     "regulator": "CMA (Saudi Arabia)",
-    "runs_seen": 1,
+    "runs_seen": 3,
     "status": "ok"
   },
   {
@@ -84,15 +108,23 @@
       {
         "count": 103,
         "date": "2026-09-24"
+      },
+      {
+        "count": 103,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 103,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-24",
+    "last_success_date": "2026-09-28",
     "latest_count": 103,
     "note": null,
     "partial": false,
     "register": "cma-uae",
     "regulator": "Capital Market Authority (UAE)",
-    "runs_seen": 2,
+    "runs_seen": 4,
     "status": "ok"
   },
   {
@@ -117,15 +149,23 @@
       {
         "count": 434,
         "date": "2026-09-23"
+      },
+      {
+        "count": null,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 434,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-23",
+    "last_success_date": "2026-09-28",
     "latest_count": 434,
     "note": null,
     "partial": false,
     "register": "dfsa-difc",
     "regulator": "DFSA (DIFC)",
-    "runs_seen": 5,
+    "runs_seen": 7,
     "status": "ok"
   },
   {
@@ -146,15 +186,23 @@
       {
         "count": 412,
         "date": "2026-09-23"
+      },
+      {
+        "count": null,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 416,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-23",
-    "latest_count": 412,
+    "last_success_date": "2026-09-28",
+    "latest_count": 416,
     "note": null,
     "partial": false,
     "register": "fsra-adgm",
     "regulator": "FSRA (ADGM)",
-    "runs_seen": 4,
+    "runs_seen": 6,
     "status": "ok"
   },
   {
@@ -175,19 +223,48 @@
       {
         "count": 317,
         "date": "2026-09-23"
+      },
+      {
+        "count": null,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 317,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-23",
+    "last_success_date": "2026-09-28",
     "latest_count": 317,
     "note": null,
     "partial": false,
     "register": "regafi-france",
     "regulator": "ACPR (France)",
-    "runs_seen": 4,
+    "runs_seen": 6,
     "status": "ok"
   },
   {
-    "consecutive_failures": 3,
+    "consecutive_failures": 0,
+    "history": [
+      {
+        "count": null,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 132,
+        "date": "2026-09-28"
+      }
+    ],
+    "last_success_date": "2026-09-28",
+    "latest_count": 132,
+    "note": null,
+    "partial": false,
+    "register": "rfp:adgpg",
+    "regulator": "Abu Dhabi Government Procurement Gateway",
+    "runs_seen": 2,
+    "status": "ok"
+  },
+  {
+    "consecutive_failures": 5,
     "history": [
       {
         "count": null,
@@ -200,6 +277,14 @@
       {
         "count": null,
         "date": "2026-09-23"
+      },
+      {
+        "count": null,
+        "date": "2026-09-28"
+      },
+      {
+        "count": null,
+        "date": "2026-09-28"
       }
     ],
     "last_success_date": null,
@@ -208,7 +293,7 @@
     "partial": false,
     "register": "rfp:ebrd",
     "regulator": "EBRD procurement",
-    "runs_seen": 3,
+    "runs_seen": 5,
     "status": "failing"
   },
   {
@@ -225,15 +310,23 @@
       {
         "count": 19,
         "date": "2026-09-23"
+      },
+      {
+        "count": null,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 19,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-23",
+    "last_success_date": "2026-09-28",
     "latest_count": 19,
     "note": null,
     "partial": false,
     "register": "rfp:isdb",
     "regulator": "IsDB (Islamic Development Bank) tenders",
-    "runs_seen": 3,
+    "runs_seen": 5,
     "status": "ok"
   },
   {
@@ -250,15 +343,23 @@
       {
         "count": 63,
         "date": "2026-09-23"
+      },
+      {
+        "count": null,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 78,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-23",
-    "latest_count": 63,
+    "last_success_date": "2026-09-28",
+    "latest_count": 78,
     "note": null,
     "partial": false,
     "register": "rfp:ungm",
     "regulator": "UNGM (UN Global Marketplace)",
-    "runs_seen": 3,
+    "runs_seen": 5,
     "status": "ok"
   },
   {
@@ -275,15 +376,23 @@
       {
         "count": 69,
         "date": "2026-09-23"
+      },
+      {
+        "count": null,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 70,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-23",
-    "latest_count": 69,
+    "last_success_date": "2026-09-28",
+    "latest_count": 70,
     "note": null,
     "partial": false,
     "register": "rfp:world-bank",
     "regulator": "World Bank eProcure (procurement notices API)",
-    "runs_seen": 3,
+    "runs_seen": 5,
     "status": "ok"
   },
   {
@@ -292,15 +401,23 @@
       {
         "count": 39,
         "date": "2026-09-25"
+      },
+      {
+        "count": null,
+        "date": "2026-09-28"
+      },
+      {
+        "count": 39,
+        "date": "2026-09-28"
       }
     ],
-    "last_success_date": "2026-09-25",
+    "last_success_date": "2026-09-28",
     "latest_count": 39,
     "note": null,
     "partial": false,
     "register": "sama-saudi",
     "regulator": "SAMA (Saudi Central Bank)",
-    "runs_seen": 1,
+    "runs_seen": 3,
     "status": "ok"
   }
 ]

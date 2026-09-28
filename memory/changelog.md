@@ -1365,3 +1365,52 @@ lost. That distinction is the entire reason this is a queue and not a filter.
 
 Decisions now stand at **396 rejected · 51 accepted · 29 deferred**, all rendered on the Candidates
 view with their reasoning.
+
+## 2026-09-28 — Abu Dhabi tender radar built, after the browser gave up the real contract
+
+I had declined to build this three days ago because the API returned 10 rows of 132 and no
+pagination parameter I could guess changed that. ⚠ **The answer was not to guess harder — it was to
+watch the page make the request.** Driving the site in the browser pane and reading its own minified
+bundle gave the payload the front-end actually sends:
+
+```
+POST /SCAPI/ADGEs/AlMaqtaa/Tender/List   (form-encoded, NOT JSON)
+status=OPEN&offset=0&limit=500&Category=&Entity=&Sorting=LAST_CREATED&DueDate=&Name=
+```
+
+The fields are **`offset` and `limit`**. Every JSON payload is silently ignored — the endpoint
+answers 200 and hands back its default 10 whatever you send, including form-encoded
+`pageIndex/pageSize`. `limit=500` returns all 132 in one call.
+
+⚠ **A connector shipped on the guessed contract would have read 7% and reported "no financial
+tenders in Abu Dhabi".** That is the UNGM failure exactly — a partial read that looks like good
+news. So `fetch_notices()` compares what it read against the register's own `TenderCount` and
+**raises rather than report a partial scan**, and that guard has more tests than the parsing does.
+
+**Measured, complete: 132 of 132 open tenders, 0 in our category.** The buyers are mostly
+municipalities and schools. Three were surfaced by the watched-buyer rule — Abu Dhabi's Department
+of Finance and its Investment Office — and none was relevant on inspection (AI agents, ventilation
+works, a services panel). ⚠ That is the radar working: it surfaces a finance ministry's tender for a
+glance without claiming it is ours.
+
+Wired into `run_all.py`'s `AUX_MODULES`, so it reports beside the registers. **Sources view: 12 ok,
+1 failing** — EBRD, still correctly and deliberately.
+
+⚠ Caught while wiring: the per-source tally read **"0 rejected"** while rejecting 129, because the
+notices did not carry the short join key. The multilateral radar had the identical bug and reported
+0 of 88. Fixed, with a test naming both.
+
+⚠ A transient DNS outage mid-run marked three live sources as failed. The network recovered, the
+pass was re-run, and the view now shows the truth — a failing source is only worth anything if it
+means something.
+
+### ORIAS — advanced, not finished
+Browser work established three things the earlier attempt had wrong: the `SYNCHRONIZER_TOKEN` is
+**single-use** (reusing it returns an ~1,800-byte error page that reads exactly like "no results"),
+`etatInscrit` takes **`INSCRIT`** and not `true`, and with a fresh token the register genuinely does
+query — `PATRIMOINE` went from 2 rows to 16. **My earlier conclusion that the search only filters
+one cached page was wrong.**
+
+⚠ Still unsolved: combining `categorieIfinance=CIF` with a name returns rows from the **cross-border
+EU-passporting table** (`ACCEPTE`, category `IAS`, country `LU`) rather than the French CIF register.
+A follow-up agent was dispatched and died on an unrelated TLS-proxy error before reporting.

@@ -346,5 +346,29 @@
     "label": "authorised activities changed",
     "register": "cma-uae",
     "woke": true
+  },
+  {
+    "after": "https://ltcapital.fr/",
+    "before": null,
+    "company_name": "LT CAPITAL",
+    "company_slug": "lt-capital",
+    "date": "2026-09-28",
+    "field": "website",
+    "is_trigger": false,
+    "label": "website published (was unknown)",
+    "register": "amf-france",
+    "woke": false
+  },
+  {
+    "after": "+971 000000000",
+    "before": null,
+    "company_name": "CLIPWAY MEA LIMITED",
+    "company_slug": null,
+    "date": "2026-09-28",
+    "field": "phone",
+    "is_trigger": false,
+    "label": "phone published (was unknown)",
+    "register": "fsra-adgm",
+    "woke": false
   }
 ]
