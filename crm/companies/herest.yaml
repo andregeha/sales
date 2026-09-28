@@ -32,7 +32,7 @@ tags:
 - no-current-trigger
 - established
 created: '2026-09-22'
-updated: '2026-09-23'
+updated: '2026-09-28'
 contacts:
 - name: Jerome Jambert
   title: Co-founder & Gerant
@@ -87,5 +87,19 @@ activities:
     https://www.herest.fr/mentions-legales/. Applied email contact@herest.fr, phone +33320111058. Also
     published there: contact@sewan.fr, conformite@herest.fr. Every address here was printed on the firm''s
     own site and transcribed, never constructed — challenge any of it against the page it came from.'
+  link: null
+- date: '2026-09-28'
+  type: research
+  summary: 'ORIAS register check via tools/connectors/orias_france.py, answering this record''s open question
+    (''CIF/ORIAS status implied by service description but not verified''). ANSWER: Herest is NOT ORIAS-registered.
+    Checked by name (HEREST) and by SIREN 534416706 - the French company registry''s HEREST, NAF 70.22Z,
+    seat in Marcq-en-Baroeul, which matches this record''s city - with INSCRIT only and with radiated
+    entries included. Nothing. Controls through the identical code path (ORIAS 08046193, 19007891) return
+    their firms correctly, so this is a real absence, not a broken lookup. Reading: this is NOT disqualifying
+    and arguably confirms the segment. A firm giving regulated investment advice in France must be ORIAS-registered
+    as CIF; a family office that manages its own families'' wealth without selling regulated advice need
+    not be. Absence from ORIAS plus NAF 70.22Z (conseil pour les affaires et autres conseils de gestion)
+    is consistent with a genuine multi-family office rather than an advisory practice. regulator stays
+    null, now as a verified null rather than an unchecked one.'
   link: null
 next_action: null

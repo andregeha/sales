@@ -37,7 +37,7 @@ tags:
 - network
 - disqualified
 created: '2026-09-22'
-updated: '2026-09-23'
+updated: '2026-09-28'
 contacts: []
 fit:
   score: 25
@@ -65,5 +65,19 @@ activities:
     Filled legal_name ''ROCKFI''. Legal form per GLEIF: 6CHY. crm/SCHEMA.md has no `lei` field, so the
     LEI itself lives only in this note, not a structured field. Match was made on normalized name + country
     only, not a second identifier — treat as provisional and challenge if it looks wrong. Record: https://search.gleif.org/#/record/969500UBJ08SNZOBWR30'
+  link: null
+- date: '2026-09-28'
+  type: research
+  summary: 'ORIAS register check via tools/connectors/orias_france.py: the register returns NO entry for
+    RockFi, checked five ways on 2026-09-28 - by name (ROCKFI, ROCK), by published ORIAS number 23004556,
+    by all four RockFi SIRENs from the French company registry (953123593 ROCKFI, 984452615 ROCKFI FRANCE,
+    945011724 ROCKFI INVEST, 107156788 ROCKFI PHILANTHROPY), with INSCRIT only, with INSCRIT+RADIE, and
+    with no state filter. Controls confirm the lookup works: ORIAS numbers 08046193 and 19007891 return
+    their firms correctly through the identical code path. RockFi''s own mentions legales (read live 2026-09-28)
+    does claim ORIAS 23004556 as courtier d''assurance, CIF and COBSP, and Anacofi membership E010552.
+    The discrepancy is UNEXPLAINED - most likely a lapsed or non-renewed registration (ORIAS requires
+    annual renewal) or a number belonging to a related entity. Recorded as a discrepancy, not as a finding
+    of misrepresentation. Does not change status: RockFi is already disqualified for building its own
+    back/middle-office technology.'
   link: null
 next_action: null

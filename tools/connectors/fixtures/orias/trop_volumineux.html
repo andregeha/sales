@@ -1,0 +1,62 @@
+<!-- RECONSTRUCTED FIXTURE — not a byte-for-byte capture, unlike the other files in this directory.
+     Read this comment before trusting it as "real".
+
+     What IS real: the message text ("Le résultat de votre recherche est trop volumineux. Veuillez
+     affiner vos critères de recherche.") is transcribed byte-for-byte from the live site, where it
+     appears on every single response as `var toolarge = "...";` inside a <script> tag (confirmed on
+     2026-09-28 across ~20 live queries, including ones spanning 700+ pages of results). The rendering
+     pattern below — a <span> inside `mainResult_wrapper--lineResult` — is the exact template ORIAS
+     uses for its sibling "Aucun résultat" state, copied verbatim from a real capture.
+
+     What is NOT real: despite deliberately broad queries (single-letter name substrings, no state
+     filter, `etatRadie=RADIE` alone spanning ~14,000 rows across 707 pages), the live site never
+     actually served this message during this session — every query either paginated silently or
+     returned real rows. The `toolarge` string looks like dead/defensive JS that the template always
+     emits, and I could not find the live trigger condition within a reasonable, courteous number of
+     requests to a small public register. This fixture exists so the safety property (never report a
+     refused query as a clean zero) has a test, using the site's own real string in its own real
+     rendering slot. Flagged honestly rather than silently presented as another live capture. -->
+<html><body>
+<div class="tab-content">
+<div class="tab-pane fade show active" id="inters" role="tabpanel">
+
+<br/>
+
+<div class="mainResult_wrapper" style="padding-bottom: 10px">
+    <div class="mainResult_wrapper--lineResult">
+        <span style="margin-left: 43%;font-family: HelveticaNeueBold;">
+            Le résultat de votre recherche est trop volumineux. Veuillez affiner vos critères de recherche.
+        </span>
+    </div>
+</div>
+
+<script>
+    var toolarge = "Le résultat de votre recherche est trop volumineux. Veuillez affiner vos critères de recherche."
+        $(document).ready(function(){
+            $('[data-toggle="tooltip"]').tooltip();
+        });
+</script>
+
+        </div>
+
+        <div class="tab-pane fade " id="notifs" role="tabpanel">
+
+<br/>
+
+<div class="mainResult_wrapper" style="padding-bottom: 10px">
+    <div class="mainResult_wrapper--lineResult">
+        <span style="margin-left: 43%;font-family: HelveticaNeueBold;">
+            Aucun résultat
+        </span>
+    </div>
+</div>
+
+<script>
+    var toolarge = "Le résultat de votre recherche est trop volumineux. Veuillez affiner vos critères de recherche."
+        $(document).ready(function(){
+            $('[data-toggle="tooltip"]').tooltip();
+        });
+</script>
+
+</div>
+</body></html>

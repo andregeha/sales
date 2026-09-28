@@ -1,63 +1,93 @@
-# ORIAS (France) — reachable, not readable, and why that is the finding
+# ORIAS (France) — a lookup instrument, not an enumeration source
 
-> Probed live 2026-09-25. Read this before anyone tries again.
+> Probed live 2026-09-25, **re-probed and substantially corrected 2026-09-28**.
+> Read this before anyone tries again — including the section on what the 2026-09-25 probe got wrong.
 
 ## Why we want it
 
 French **MFOs and wealth advisers register as *conseillers en investissements financiers* (CIF)**,
 not as sociétés de gestion, so they are invisible to the AMF list that gives us 666 French firms.
-France is our largest market (986 records) and `France × family_office` is fed only by SIRENE
-candidates. ORIAS is the register that would close that.
+France is our largest market and `France × family_office` is fed only by SIRENE candidates, where
+NAF 64.20Z is *every holding company in France*. ORIAS is the register that speaks to that gap.
 
-## What works
+Crucially, **every ORIAS row carries a SIREN** — the exact join key our French records and our
+SIRENE candidates already hold. That is what makes it useful even though it cannot be enumerated.
 
-- `https://www.orias.fr/home/showAdvancedSearch` — HTTP 200, a normal CSRF-protected form
-  (`SYNCHRONIZER_TOKEN` + `SYNCHRONIZER_URI`, both read from the page).
-- `POST /home/resultAdvancedSearch` with `categorieIfinance=CIF` and `etatInscrit=true` returns
-  **HTTP 200 and 20 result rows**: registration number, status, SIREN, name, and the categories the
-  firm holds (with `SUPPRIMÉ` marking ones withdrawn).
-- The `denominationSociale` filter **does** do partial matching — `FILIGRANE` correctly returns
-  `FILIGRANE PATRIMOINE`.
+## ⚠ Correcting the 2026-09-25 conclusion
 
-## ⚠ Why it is not usable, proven rather than assumed
+The previous version of this file concluded ORIAS was "reachable, not readable" — that every search
+merely filtered a single cached page of 20. **That was wrong, and it was our bug, not theirs.**
 
-Every filtered search returns **only rows drawn from that same unfiltered page of 20**:
+Two mistakes produced it:
 
-| Query | Rows | All within the unfiltered 20? |
-|---|---:|---|
-| *(unfiltered)* | 20 | — |
-| `PATRIMOINE` | 2 | yes |
-| `CONSEIL` | 2 | yes |
-| `A` | **6** | **yes** |
-| `GESTION` | 0 | — |
-| `family office` | 0 | — |
+1. **`etatInscrit` takes `INSCRIT`, not `true`.** With `true` the register silently under-returns.
+   The same `denominationSociale=PATRIMOINE` query returns **2 rows** with `true` and **22 rows**
+   with `INSCRIT`. Every number in the old evidence table was measured through this bug.
+2. **`SYNCHRONIZER_TOKEN` is single-use.** Reusing a session makes the server return **HTTP 500 for
+   every subsequent request** — including queries that succeeded moments before. On 2026-09-28 this
+   sent me down a long false trail: I concluded in turn that the register 500s on category+name,
+   then that it 500s on multi-word terms, then that ORIAS was down. A clean `CookieJar` per query
+   returned HTTP 200 and 22 rows immediately. The site was healthy the entire time.
 
-**Searching for the single letter "A" returns six rows.** In a register of roughly 5,000 CIF
-entries, that is not a query — it is a filter applied to one page the server had already decided to
-send. `GESTION` returning zero across all of France proves the same thing from the other side.
+The lesson worth keeping: **an error we caused looks exactly like a source that is broken**, and the
+cheap way to tell them apart is a clean session from outside the tool you have been hammering.
 
-The page's HTML does contain real pagination markup (`Page`, `pagination`), so the register is
-paged; our POST simply is not driving it.
+## The protocol, as measured
 
-**Therefore: no conclusion about French family offices can be drawn from this.** "We searched ORIAS
-for 'family office' and found none" would have been a false statement about the market, produced by
-a filter that never reached the data — the exact failure this workspace found in UNGM on 2026-09-23,
-where source-side keyword filtering returned zero from four populated markets.
+One clean session per query. Two requests:
 
-## What would make it work
+1. `GET /home/showAdvancedSearch` → scrape `SYNCHRONIZER_TOKEN` and `SYNCHRONIZER_URI`.
+2. `POST /home/resultAdvancedSearch`, form-encoded, `Referer` set:
 
-The pagination contract, taken from the real request rather than inferred: **ten minutes with a
-browser's network tab on `resultAdvancedSearch`**, capturing the form fields the page sends when you
-click through to page 2. That is the missing piece, and it is a human's ten minutes against an hour
-of guessing.
+```
+SYNCHRONIZER_TOKEN=<fresh>&SYNCHRONIZER_URI=/home/showAdvancedSearch&etatInscrit=INSCRIT&sireen=508506839
+```
 
-## ⚠ And a judgement to make before building it anyway
+Search fields (exact names, off the live form): `sireen` (SIREN — **the reliable one**),
+`denominationSociale`, `numeroImmatriculation`, `nom`, `prenom`, `nomContact`, `prenomContact`,
+`denominationMandant`, `sirenMandant`, `ville`, `pays`. State: `etatInscrit=INSCRIT`,
+`etatRadie=RADIE`. Category: `categorieIfinance=CIF|ALPSI`.
 
-Even fully readable, CIF is roughly **5,000 firms, overwhelmingly one- and two-person IFA practices
-advising retail clients on life-insurance wrappers**. They are not our buyer. The valuable subset —
-French MFOs — is a small minority inside it.
+### Two parsing traps
 
-So the right use of ORIAS is **not** "ingest the CIF register". It is a **targeted lookup**: search
-it for the specific firms we already suspect, and for segment terms, once the search genuinely
-queries the register. Ingesting 5,000 micro-advisers would repeat the *Agent PSP* mistake that this
-CRM was explicitly built to avoid, and would bury a 570-row review queue under ten times its size.
+- **Two result panes.** `id="inters"` is the French register — ours. `id="notifs"` is EU passporting
+  (foreign firms notifying into France: status `ACCEPTE`, no SIREN) — **not ours**. Parsing the
+  whole document mixes Luxembourg `IAS` rows into French results.
+- **The category cell is structured.** One `<div>` per registration: an `<a>` whose text is the code
+  and whose `title` is the French long name, plus an optional red `SUPPRIMÉ` span. Flattened to text
+  it becomes an unusable jumble. A firm may hold the same code **twice — once withdrawn, once
+  active** (re-registration); a code is active if *any* of its divs lacks `SUPPRIMÉ`.
+  SIREN 508 506 839 (FILIGRANE PATRIMOINE) is exactly this case.
+
+## Why it still cannot be enumerated
+
+All measured 2026-09-28:
+
+- **No bulk export.** `data.gouv.fr` API search for "orias" → **0 datasets**. No download link
+  anywhere in the site navigation.
+- **Category alone does not enumerate.** `categorieIfinance=CIF` with no name returns **21**
+  results. France's CIF population is in the thousands.
+- **Pagination is not reachable.** The page defines `goToPage(formId, page)`, which sets a hidden
+  `paginateTargetPage_<formId>` field. Posting `paginateTargetPage_theForm=0|1|2` returns a
+  byte-identical page one, three times over.
+- **Broad queries are refused**, with `"Le résultat de votre recherche est trop volumineux."`
+  ⚠ That string is a *refused query*, never an empty result, and must never be reported as
+  "this firm is not registered".
+- **Name-sweeping for the segment does not work.** `denominationSociale=FAMILY OFFICE` returns
+  **0** French registrations. French family offices are not named "family office".
+
+## So what we built
+
+`tools/connectors/orias_france.py` — a **lookup and corroboration** instrument, deliberately not a
+`Connector` subclass, because it creates nothing:
+
+- `lookup(siren=…|name=…)` → the firm's registrations, each code with its active/withdrawn state.
+- `--corroborate` — walk French firms we already hold that carry a SIREN, look each up, cache to
+  `crm/candidates/orias-cache.json`, and report how many carry an **active CIF**.
+
+The point is not to add French firms. It is to tell a real financial-advice firm apart from a
+holding company inside the SIRENE noise we already have — using the register that, in France, only
+the real ones are on.
+
+**It writes no candidates, mutates no records and changes no score.** It produces evidence; what to
+do with the evidence is a human call, and a separate one.

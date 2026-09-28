@@ -1,0 +1,11 @@
+<!-- SYNTHETIC FIXTURE — not captured from the live site. This simulates the one failure mode we
+     cannot capture live without ORIAS actually breaking: the search form page shipping without a
+     SYNCHRONIZER_TOKEN field, e.g. after a site redesign. A silent empty result here would read as
+     "no registrations found", which is the single most dangerous lie this module could tell — so it
+     must raise instead. Deliberately minimal. -->
+<html><body>
+<form id="theForm" action="/home/showAdvancedSearch" method="post">
+    <input type="text" name="denominationSociale" />
+    <button type="submit">Rechercher</button>
+</form>
+</body></html>

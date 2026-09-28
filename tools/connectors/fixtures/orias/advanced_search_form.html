@@ -1,0 +1,764 @@
+<!-- TRIMMED FIXTURE: captured live from GET https://www.orias.fr/home/showAdvancedSearch on 2026-09-28. Only the search form (which carries the CSRF token pair every query must scrape) is kept. -->
+<html><body>
+<form action="/home/resultAdvancedSearch" method="post" name="theForm" id="theForm" >
+<input type="hidden" name="SYNCHRONIZER_TOKEN" value="4ed86dbe-5a2f-48bd-a5cb-903458ff5961" id="SYNCHRONIZER_TOKEN" />
+<input type="hidden" name="SYNCHRONIZER_URI" value="/home/showAdvancedSearch" id="SYNCHRONIZER_URI" />
+
+    <div class="allCritersFilter" style="min-height: 160vh">
+
+        <h3 class="title">Tous les critères</h3>
+
+        <div class="content">
+            <ul class="tabs">
+                <li class="tab-link current" data-tab="tab-1">
+                    Informations générales
+                    <span class="resultSearch" id="total_infos">0</span>
+                </li>
+                <li class="tab-link" data-tab="tab-2">
+                    Intermédiaires en assurance et en réassurance
+                    <span class="resultSearch" id="total_ias">0</span>
+                </li>
+                <li class="tab-link" data-tab="tab-3">
+                    Intermédiaires en opérations de banque et en services de paiement
+                    <span class="resultSearch" id="total_iob">0</span>
+                </li>
+                <li class="tab-link" data-tab="tab-4">
+                    Intermédiaire en finance
+                    <span class="resultSearch" id="total_finance">0</span>
+                </li>
+            </ul>
+
+            <div class="tab-content current" id="tab-1" style="max-height: fit-content !important;">
+                <h4 class="title">Saisir les informations générales</h4>
+
+                <div class="lineForm" style="margin-bottom: 0">
+                    <h5 class="subTitle iconInter">Intermédiaire</h5>
+                    <br/>
+
+                    <div class="checkValue">
+                        <div class="item">
+                            <input value="INSCRIT" type="checkbox" name="etatInscrit"
+                                   id="inscrit"
+                                   onclick="attachCheckgeneralInfos(this)" />
+                            <label for="inscrit">Inscrit</label>
+                        </div>
+
+                        <div class="item">
+                            <input value="RADIE" type="checkbox" name="etatRadie" id="radie"
+                                   onclick="attachCheckgeneralInfos(this)" />
+                            <label for="radie">Radié</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lineForm">
+                    <div class="inputField jenesuispasopaque">
+                        <label for="immatriculation">N° Immatriculation</label>
+                        <input name="numeroImmatriculation" type="text" id="immatriculation"
+                               onchange="attachCheckSaisie(this)" value=""/>
+                        <span class="info">Message d’info</span>
+                    </div>
+
+                    <div class="inputField jenesuispasopaque">
+                        <label for="siren">N° SIREN</label>
+                        <input name="sireen" type="text" id="siren" onchange="attachCheckSaisie(this)" maxlength="9"
+                               value=""/>
+                        <span class="info">Message d’info</span>
+                    </div>
+                </div>
+
+                <div class="lineForm">
+                    <h5 class="subTitle iconPM">Personne morale</h5>
+
+                    <div class="inputField jenesuispasopaque block">
+                        <label for="denomination">Dénomination</label>
+                        <input name="denominationSociale" type="text" id="denomination"
+                               onchange="attachCheckSaisie(this)" value="">
+                        <span class="info">Message d’info</span>
+                    </div>
+
+                    <div class="inputField jenesuispasopaque">
+                        <label for="lastNamepm">Nom du contact</label>
+                        <input type="text" id="lastNamepm" name="nomContact" onchange="attachCheckSaisie(this)"
+                               value="">
+                        <span class="info">Message d’info</span>
+                    </div>
+
+                    <div class="inputField jenesuispasopaque">
+                        <label for="firstNamepm">Prénom du contact</label>
+                        <input type="text" id="firstNamepm" name="prenomContact" onchange="attachCheckSaisie(this)"
+                               value="">
+                        <span class="info">Message d’info</span>
+                    </div>
+                </div>
+
+                <div class="lineForm">
+                    <h5 class="subTitle iconPP">Personne physique</h5>
+
+                    <div class="inputField jenesuispasopaque">
+                        <label for="firstNamepp">Prénom</label>
+                        <input type="text" id="firstNamepp" name="prenom" onchange="attachCheckSaisie(this)"
+                               value="">
+                        <span class="info">Message d’info</span>
+                    </div>
+
+                    <div class="inputField jenesuispasopaque">
+                        <label for="lastNamepp">Nom</label>
+                        <input type="text" id="lastNamepp" name="nom" onchange="attachCheckSaisie(this)"
+                               value="">
+                        <span class="info">Message d’info</span>
+                    </div>
+                </div>
+
+                <div class="lineForm">
+                    <h5 class="subTitle iconAdress">Coordonnées</h5>
+
+                    <div class="inputField jenesuispasopaque">
+                        <label for="city">Ville</label>
+                        <input name="ville" id="city"
+                               list="list-ville"
+                               onchange="attachCheckSaisie(this)" value=""
+                               class="form-control refVille">
+                        <datalist id="list-ville">
+                        </datalist>
+                        <span class="info">Message d’info</span>
+                    </div>
+
+                    <div class="inputField jenesuispasopaque">
+                        <label for="countryPays">Pays</label>
+                        <input name="pays" id="countryPays"
+                               list="list-pays" onchange="attachCheckSaisie(this)"
+                               value=""
+                               class="form-control refPays">
+                        <datalist id="list-pays">
+                        </datalist>
+                        <span class="info">Message d’info</span>
+                    </div>
+                </div>
+
+                <div class="lineForm">
+                    <h5 class="subTitle iconMandant">Mandant</h5>
+
+                    <div class="inputField jenesuispasopaque">
+                        <label for="denomMandant">Dénomination du mandant</label>
+                        <input type="text" id="denomMandant" name="denominationMandant"
+                               onchange="attachCheckSaisie(this)" value="">
+                        <span class="info">Message d’info</span>
+                    </div>
+
+                    <div class="inputField jenesuispasopaque">
+                        <label for="sirenMand">N° SIREN du mandant</label>
+                        <input type="text" id="sirenMand" name="sirenMandant" onchange="attachCheckSaisie(this)"
+                               value="">
+                        <span class="info">Message d’info</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="tab-2" style="max-height: fit-content !important;">
+                <h4 class="title">Sélectionner vos types de catégories</h4>
+
+                <div class="checkValue">
+                    <div class="item">
+                        <input type="checkbox" id="check_ias_aga" value="AGA" class="theClass"
+                               name="categorieIas"
+                               onclick=attachCheckHandler(this) />
+                        <label for="check_ias_aga">Agent général d’assurance (AGA)</label>
+                    </div>
+
+                    <div class="item">
+                        <input type="checkbox" id="check_ias_coa" value="COA" class="theClass"
+                               name="categorieIas"
+                               onclick=attachCheckHandler(this) />
+                        <label for="check_ias_coa">Courtier d’assurance ou de réassurance (COA)</label>
+                    </div>
+
+                    <div class="item">
+                        <input type="checkbox" id="check_ias_ma" value="MA" name="categorieIas"
+                               onclick=attachCheckHandler(this) />
+                        <label for="check_ias_ma">Mandataire d’assurance (MA)</label>
+                    </div>
+
+                    <div class="item">
+                        <input type="checkbox" id="check_ias_mal" value="MAL" name="categorieIas"
+                               onclick=attachCheckHandler(this) />
+                        <label for="check_ias_mal">Mandataire d’assurance lié (MAL)</label>
+                    </div>
+
+                    <div class="item">
+                        <input type="checkbox" id="check_ias_mia" value="MIA" name="categorieIas"
+                               onclick=attachCheckHandler(this) />
+                        <label for="check_ias_mia">Mandataire d’intermédiaire d’assurance (MIA)</label>
+                    </div>
+
+                    <div class="item">
+
+                        <input type="checkbox" id="check_notificationEntrantePaysIAS" value="EII" name="categorieIas" onclick="attachCheckHandler(this)" />
+
+                        <label for="check_notificationEntrantePaysIAS">
+                            Intermédiaire en Assurance Européen
+                        </label>
+
+                    </div>
+
+                    
+
+<div class="inputField" style="display:none" id="select-notificationEntrantePaysIAS">
+
+    <label for="notificationEntrantePaysIAS">Sélectionner un pays européen</label>
+
+    
+    <select id="notificationEntrantePaysIAS" name="notificationEntrantePaysIAS" class="selectBox selectBox-dropdown-language" style="display: none;">
+
+        <option value="" selected=&quot;selected&quot;></option>
+
+        
+
+            
+            <option value="DE" >
+                Allemagne
+            </option>
+
+        
+
+            
+            <option value="AT" >
+                Autriche
+            </option>
+
+        
+
+            
+            <option value="BE" >
+                Belgique
+            </option>
+
+        
+
+            
+            <option value="BG" >
+                Bulgarie
+            </option>
+
+        
+
+            
+            <option value="CY" >
+                Chypre
+            </option>
+
+        
+
+            
+            <option value="HR" >
+                Croatie
+            </option>
+
+        
+
+            
+            <option value="DK" >
+                Danemark
+            </option>
+
+        
+
+            
+            <option value="ES" >
+                Espagne
+            </option>
+
+        
+
+            
+            <option value="EE" >
+                Estonie
+            </option>
+
+        
+
+            
+            <option value="FI" >
+                Finlande
+            </option>
+
+        
+
+            
+            <option value="GR" >
+                Grèce
+            </option>
+
+        
+
+            
+            <option value="HU" >
+                Hongrie
+            </option>
+
+        
+
+            
+            <option value="IE" >
+                Irlande
+            </option>
+
+        
+
+            
+            <option value="IS" >
+                Islande
+            </option>
+
+        
+
+            
+            <option value="IT" >
+                Italie
+            </option>
+
+        
+
+            
+            <option value="LV" >
+                Lettonie
+            </option>
+
+        
+
+            
+            <option value="LI" >
+                Liechtenstein
+            </option>
+
+        
+
+            
+            <option value="LT" >
+                Lituanie
+            </option>
+
+        
+
+            
+            <option value="LU" >
+                Luxembourg
+            </option>
+
+        
+
+            
+            <option value="MT" >
+                Malte
+            </option>
+
+        
+
+            
+            <option value="NO" >
+                Norvège
+            </option>
+
+        
+
+            
+            <option value="NL" >
+                Pays-Bas
+            </option>
+
+        
+
+            
+            <option value="PL" >
+                Pologne
+            </option>
+
+        
+
+            
+            <option value="PT" >
+                Portugal
+            </option>
+
+        
+
+            
+            <option value="CZ" >
+                République tchèque
+            </option>
+
+        
+
+            
+            <option value="RO" >
+                Roumanie
+            </option>
+
+        
+
+            
+            <option value="SK" >
+                Slovaquie
+            </option>
+
+        
+
+            
+            <option value="SI" >
+                Slovénie
+            </option>
+
+        
+
+            
+            <option value="SE" >
+                Suède
+            </option>
+
+        
+
+    </select>
+
+    <span class="info">
+        Message d’info
+    </span>
+
+</div>
+
+                </div>
+
+            </div>
+
+            <div class="tab-content" id="tab-3" style="max-height: fit-content !important;">
+                <h4 class="title">Sélectionner vos types de catégories</h4>
+
+                <div class="checkValue">
+                    <div class="item">
+                        <input class="chkb" type="checkbox" id="check_cobsp" value="COBSP"
+                               name="categorieIob"
+                               onclick=attachCheckHandlerIob(this) />
+                        <label for="check_cobsp">Courtier en opérations de banque et en services de paiement (COBSP)</label>
+                    </div>
+
+                    <div class="item">
+                        <input type="checkbox" id="check_mobspl" value="MOBSPL" name="categorieIob"
+                               onclick=attachCheckHandlerIob(this) />
+                        <label for="check_mobspl">Mandataire exclusif en opérations de banque et en services de paiement (MOBSPL)</label>
+                    </div>
+
+                    <div class="item">
+                        <input type="checkbox" id="check_mobsp" value="MOBSP" name="categorieIob"
+                               onclick=attachCheckHandlerIob(this) />
+                        <label for="check_mobsp">Mandataire non-exclusif en opérations de banque et en services de paiement (MOBSP)</label>
+                    </div>
+
+                    <div class="item">
+                        <input type="checkbox" id="check_miobsp" value="MIOBSP" name="categorieIob"
+                               onclick=attachCheckHandlerIob(this) />
+                        <label for="check_miobsp">Mandataire d’intermédiaires en opérations de banque et en services de paiement (MIOBSP)</label>
+                    </div>
+
+                    <div class="item">
+
+                        <input type="checkbox" id="check_notificationEntrantePaysIOB" value="ICIE" name="categorieIob" onclick="attachCheckHandlerIob(this)" />
+
+                        <label for="check_notificationEntrantePaysIOB">
+                            Intermédiaires en crédit immobilier Européen
+                        </label>
+
+                    </div>
+
+                    
+
+<div class="inputField" style="display:none" id="select-notificationEntrantePaysIOB">
+
+    <label for="notificationEntrantePaysIOB">Sélectionner un pays européen</label>
+
+    
+    <select id="notificationEntrantePaysIOB" name="notificationEntrantePaysIOB" class="selectBox selectBox-dropdown-language" style="display: none;">
+
+        <option value="" selected=&quot;selected&quot;></option>
+
+        
+
+            
+            <option value="DE" >
+                Allemagne
+            </option>
+
+        
+
+            
+            <option value="AT" >
+                Autriche
+            </option>
+
+        
+
+            
+            <option value="BE" >
+                Belgique
+            </option>
+
+        
+
+            
+            <option value="BG" >
+                Bulgarie
+            </option>
+
+        
+
+            
+            <option value="CY" >
+                Chypre
+            </option>
+
+        
+
+            
+            <option value="HR" >
+                Croatie
+            </option>
+
+        
+
+            
+            <option value="DK" >
+                Danemark
+            </option>
+
+        
+
+            
+            <option value="ES" >
+                Espagne
+            </option>
+
+        
+
+            
+            <option value="EE" >
+                Estonie
+            </option>
+
+        
+
+            
+            <option value="FI" >
+                Finlande
+            </option>
+
+        
+
+            
+            <option value="GR" >
+                Grèce
+            </option>
+
+        
+
+            
+            <option value="HU" >
+                Hongrie
+            </option>
+
+        
+
+            
+            <option value="IE" >
+                Irlande
+            </option>
+
+        
+
+            
+            <option value="IS" >
+                Islande
+            </option>
+
+        
+
+            
+            <option value="IT" >
+                Italie
+            </option>
+
+        
+
+            
+            <option value="LV" >
+                Lettonie
+            </option>
+
+        
+
+            
+            <option value="LI" >
+                Liechtenstein
+            </option>
+
+        
+
+            
+            <option value="LT" >
+                Lituanie
+            </option>
+
+        
+
+            
+            <option value="LU" >
+                Luxembourg
+            </option>
+
+        
+
+            
+            <option value="MT" >
+                Malte
+            </option>
+
+        
+
+            
+            <option value="NO" >
+                Norvège
+            </option>
+
+        
+
+            
+            <option value="NL" >
+                Pays-Bas
+            </option>
+
+        
+
+            
+            <option value="PL" >
+                Pologne
+            </option>
+
+        
+
+            
+            <option value="PT" >
+                Portugal
+            </option>
+
+        
+
+            
+            <option value="CZ" >
+                République tchèque
+            </option>
+
+        
+
+            
+            <option value="RO" >
+                Roumanie
+            </option>
+
+        
+
+            
+            <option value="SK" >
+                Slovaquie
+            </option>
+
+        
+
+            
+            <option value="SI" >
+                Slovénie
+            </option>
+
+        
+
+            
+            <option value="SE" >
+                Suède
+            </option>
+
+        
+
+    </select>
+
+    <span class="info">
+        Message d’info
+    </span>
+
+</div>
+
+                </div>
+
+            </div>
+
+            <div class="tab-content" id="tab-4" style="max-height: fit-content !important;">
+                <h4 class="title">Sélectionner vos types de catégories</h4>
+
+                <div class="checkValue">
+                    <div class="item">
+                        <input type="checkbox" id="check_cif" value="CIF"
+                               name="categorieIfinance"
+                               onclick="attachCheckHandlerfinance(this)" >
+                        <label for="check_cif">Conseiller en investissement financier (CIF)</label>
+                    </div>
+
+                    <div class="inputField jenesuispasopaque" style="display:none" id="select-cif">
+                        <label for="country">Sélectionner une association CIF</label>
+                        <select id="country" name="standard-dropdown" class="selectBox selectBox-dropdown-language"
+                                style="display: none;">
+                            <option value="0" selected="selected"></option>
+                            <option value="1">orias.adsearch.allcriteria.country.france</option>
+                            <option value="2">orias.adsearch.allcriteria.country.italy</option>
+                            <option value="3">orias.adsearch.allcriteria.country.spain</option>
+                            <option value="4">orias.adsearch.allcriteria.country.germany</option>
+                        </select>
+                        <span class="info">Message d’info</span>
+                    </div>
+
+                    <div class="item">
+                        <input type="checkbox" id="check_alpsi" value="ALPSI"
+                               name="categorieIfinance"
+                               onclick="attachCheckHandlerfinance(this)" />
+                        <label for="check_alpsi">Agent lié de PSI (ALPSI)</label>
+                    </div>
+
+                    <div class="item">
+                        <input type="checkbox" id="check_cip" value="CIP"
+                               name="categorieIfinance"
+                               onclick="attachCheckHandlerfinance(this)" />
+                        <label for="check_cip">Conseiller en investissements participatifs (CIP)</label>
+                    </div>
+
+                    <div class="item">
+                        <input type="checkbox" id="check_ifp" value="IFP"
+                               name="categorieIfinance"
+                               onclick="attachCheckHandlerfinance(this)" />
+                        <label for="check_ifp">Intermédiaire en financement participatif (IFP)</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+
+            <button type="submit" id="mouse" class="btn-save">
+                Voir tous les résultats
+            </button>
+
+        
+
+        
+
+        <div class="close">
+            <i class="zmdi zmdi-close-circle"></i>
+        </div>
+
+    </div>
+
+</form>
+</body></html>
