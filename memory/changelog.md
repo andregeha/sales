@@ -1462,3 +1462,82 @@ consistent with the segment rather than disqualifying, and answers that record's
 RockFi publishes ORIAS 23004556 in its `mentions légales` and the register returns nothing for it,
 checked five ways with working controls; recorded as an **unexplained discrepancy, not
 misrepresentation**, and it changes nothing commercially since RockFi is already disqualified.
+
+## 2026-09-28 — `tools/connectors/boamp_france.py`: the France tender radar, built on a source-side
+## filter that looked precise and was not
+
+France is our largest market (987 records) and had **zero** RFP coverage of its own — the existing
+radars are Gulf/Lebanon multilateral-bank sources that structurally exclude France, and Abu Dhabi.
+Built a two-source radar reading **BOAMP** (Opendatasoft JSON API, `total_count` on every page) and
+**TED** (JSON POST API, `totalNoticeCount` on every page), no login, no key, on the ADGPG pattern —
+two independent reasons to surface a notice (subject-matter term, or one of nine watched French
+public-financial buyers), every hit and rejection carrying the short source key, BOAMP and TED
+failing independently, `created` always empty. 24 no-network tests, all green.
+
+**The source-side filter that looked like it worked and was not — found before it shipped, not
+after.** BOAMP's `like` operator on `objet`/`nomacheteur` is a token-AND full-text match, not a
+phrase match: `objet like "gestion de patrimoine"` matched *"gestion du patrimoine arboré"* (a tree-
+inventory contract) because it only requires "gestion" and "patrimoine" to both appear, not
+adjacently — dropped from the query. Far worse: **TED's `notice-title~("…")` operator is a loose
+relevance/OR-style match across a phrase's individual words**, and French administrative titles
+share so many common connecting words that a combined query of 26 subject phrases + 9 buyer names
+returned 204 notices that were almost entirely fire-safety and vehicle-maintenance contracts — the
+exact UNGM failure this workspace found on 2026-09-23 (a source-side filter that returns something
+and looks like a working filter without being one). TED's subject query now uses the structured
+`classification-cpv=` field (66000000 + 72000000, confirmed live to filter server-side) instead, with
+our own regex classifier providing the real precision — the same two-stage shape `multilateral_rfp.py`
+already uses for the World Bank. `buyer-name~` measured precise when queried alone (not mixed with
+the noisy title clauses) and was kept.
+
+**A second false positive, caught only by running the finished connector live.** "CDC" is not just
+Caisse des Dépôts — it is also the standard French abbreviation for *Communauté de Communes*, an
+unrelated rural intermunicipal body. The first live run surfaced 18 "CDC \<place name\>" notices
+(insurance, demolition, tourism) as false Caisse-des-Dépôts hits before this was caught; fixed by
+dropping the bare "CDC" substring match and matching it only when it is the WHOLE buyer name (a real
+pattern: TED publication 545904-2026 states the buyer as exactly `"CDC"`), plus two confirmed real
+subsidiaries, "CDC Habitat" and "CDC Informatique", as distinct phrases. Hits dropped from 60 to 42
+on rerun. `WATCHED_BUYERS_EXACT` and its docstring record this as a fix, not a design choice made
+correctly the first time.
+
+Also caught live, from a real Caisse des Dépôts notice ("Services de gestion de portefeuilles —
+Gestion d'obligations indexées sur l'inflation"): a category-term match with no system/software word
+is a portfolio-management SERVICE mandate, not a software procurement — same discipline
+`multilateral_rfp.py` already applies (`SYSTEM_INDICATOR`), reused here. It is still surfaced (CDC is
+a watched buyer) but honestly labelled as a mandate, not a lead.
+
+**Live run, 2026-09-28:** BOAMP declared and read 15 open matching notices; TED declared and read
+777 (11 watched-buyer + 766 CPV/subject, deduplicated). 42 surfaced as worth a look — almost all
+Caisse des Dépôts/CDC Habitat/CDC Informatique/Banque de France/AMF/FRR notices with no software
+content (insurance, cleaning, training, vehicles), surfaced by the buyer rule and honestly labelled
+as such; two genuine subject-matter hits, both the same real notice on both sources (Réseau Canopé's
+migration of its "Système d'information Financier, Comptable et Commercial" to SaaS). 750 rejected
+with a stated reason each. Wired into `run_all.py`'s `AUX_MODULES`, reporting `rfp:boamp` and
+`rfp:ted` as independent rows.
+
+**⚠ Correction, after reviewing the finished radar's live output: the watched-buyer rule does not
+transfer from Abu Dhabi, and shipping it unchanged would have produced an *ignored* radar.** The
+first clean run surfaced **42 hits from 792 notices, of which roughly one was real** — event
+catering, school renovation, English lessons for AMF staff, signage, DNS servers, HR talent
+programmes, pest control, central heating, wastewater treatment at the Banque de France, water
+meters, shuttle buses. The rule is sound in Abu Dhabi, where the watched entities are few and tender
+rarely, so "watched buyer ⇒ surface it" costs a glance. It fails in France because Caisse des Dépôts
+is a vast public group — with CDC Habitat, CDC Informatique and a fleet of regional GIEs — that
+tenders constantly for its buildings-and-grounds estate. TED makes this worse by prefixing every
+title with its CPV label in French, so the estate work is highly visible.
+
+**A daily radar that shows 41 catering contracts is not a noisy radar, it is an ignored one — and an
+ignored radar misses the tender exactly as surely as a broken one**, which is the whole failure this
+module exists to prevent. Fixed with `OFF_CATEGORY_FOR_WATCHED`, applied **only** on the
+watched-buyer path so it can never suppress a genuine subject match, and rejecting **with the buyer
+named** so a set-aside notice stays traceable. The patterns are accent-tolerant on purpose: BOAMP
+titles are frequently unaccented block capitals, and a class of `[éè]` alone silently misses half
+the real corpus. Also added cross-source dedup — BOAMP and TED publish the same French tender
+verbatim, and a human must see each one once (792 read → 745 unique).
+
+Result: **42 hits → 8**, with recall on everything real preserved — all three genuine
+portfolio-management mandates (Caisse des Dépôts ×2, FRR) and Réseau Canopé's financial-system
+migration survive the gate. 221 connector tests green.
+
+⚠ Separately, a live run caught TED dropping the connection mid-fetch (`WinError 10054`). The radar
+named the source, exited non-zero and refused to report a quiet day — the fail-loud contract working
+in the wild rather than only in a test.
