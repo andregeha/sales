@@ -1414,3 +1414,51 @@ one cached page was wrong.**
 ⚠ Still unsolved: combining `categorieIfinance=CIF` with a name returns rows from the **cross-border
 EU-passporting table** (`ACCEPTE`, category `IAS`, country `LU`) rather than the French CIF register.
 A follow-up agent was dispatched and died on an unrelated TLS-proxy error before reporting.
+
+## 2026-09-28 (laptop) — ORIAS, and the discovery that France's family-office instrument was declared but not delivering
+
+**ORIAS is readable. The two previous "no"s were both our own bug**, which is the part worth
+remembering. The 2026-09-25 verdict — that the search merely filters one cached page of 20 — came
+from posting `etatInscrit=true`; the field takes `INSCRIT`, and the same query returns 2 rows versus
+22. Today's follow-on verdict, that the register 500s on category+name, was equally ours:
+`SYNCHRONIZER_TOKEN` is single-use, and a soured session returns HTTP 500 for *everything*,
+including queries that worked a minute earlier. I concluded in turn that it 500s on category+name,
+then on multi-word terms, then that ORIAS was down. A clean `CookieJar` from outside the browser
+returned 200 and 22 rows on the first attempt. **An error we caused is indistinguishable from a
+broken source, and one clean session from a different tool separates them in about a minute.**
+
+Two parsing traps, both of which had already produced wrong readings. The `ACCEPTE`/`IAS`/`LU` rows
+previously written up as "cross-border contamination" are a second tab-pane, `#notifs` — EU
+passporting notifications. And the category cell is structured, one `<div>` per registration with an
+optional red `SUPPRIMÉ`; a firm may hold the same code **twice, once withdrawn and once live**
+(FILIGRANE PATRIMOINE does), and flattening to text destroys exactly the distinction that matters.
+
+**Built `orias_france.py`** — a lookup and corroboration instrument, deliberately not a `Connector`
+subclass, because it creates nothing. Enumeration is impossible and now measured rather than
+assumed: no `data.gouv.fr` dataset, no export link, category-alone returns a nonsense 21,
+`paginateTargetPage` returns byte-identical page one three times, and broad queries are refused.
+⚠ `trop volumineux` sits in a `<script>` var on **every** response — my spec told the builder to
+treat the substring as a refusal, which would have raised on every query; it strips `<script>`
+blocks first and tests for precisely that. I also specced the corroboration join on SIREN in French
+CRM records, of which there are none (987 records, zero SIRENs). Fixed a Windows bug of my own
+finding: `--help` died inside argparse on cp1252 before printing a line.
+
+**The finding that matters more than the tool.** Corroboration over all 300 `sirene-france`
+candidates returned **0 with any ORIAS registration**, with a control immediately afterwards
+returning rows, so the negative is real. The zero is coherent: the 300 are 66.30Z (100), 66.12Z
+(100), 64.30Z (99) and 70.10Z (1) — AMF-regulated or not intermediaries at all. ORIAS advisers
+declare 66.19B, which we do not sweep, and sweeping it is not an obvious fix (10,000-result ceiling,
+largest firms are mortgage brokers).
+
+⚠ Underneath that: **`source-coverage.yaml` declared `France × family_office` as fed by SIRENE via
+64.20Z and 70.10Z, which in practice contribute 0 and 1.** The cause is a deliberate gate — both are
+`BROAD_CODES`, so only incorporations within 540 days survive, without which 64.20Z would bury the
+queue. The design is right; the coverage claim was not. The cell now reads EFFECTIVELY UNFED in
+writing, because naming an instrument that yields one candidate is the exact failure that file
+exists to prevent. Opened as questions #36–#38.
+
+**Two CRM records settled.** Herest is confirmed **not** ORIAS-registered — which for an MFO is
+consistent with the segment rather than disqualifying, and answers that record's own open question.
+RockFi publishes ORIAS 23004556 in its `mentions légales` and the register returns nothing for it,
+checked five ways with working controls; recorded as an **unexplained discrepancy, not
+misrepresentation**, and it changes nothing commercially since RockFi is already disqualified.
