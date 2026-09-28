@@ -56,6 +56,22 @@ sys.path.insert(0, str(REPO_ROOT / "tools"))
 
 import crm  # noqa: E402
 
+# ⚠ Windows console encoding. Several connectors carry "é", "—" and "⚠" in their module docstrings,
+# which argparse writes to stdout for `--help`. On a cp1252 console that raises UnicodeEncodeError
+# *inside argparse*, so the command dies before printing a line — and accented register data
+# (SUPPRIMÉ, Réseau Canopé, Société Générale) degrades to mojibake in normal output.
+#
+# site_contacts.py is the one connector that does NOT import base.py, so it carries its own copy.
+# Measured 2026-09-28: adgpg_abudhabi, dfsa_difc and sirene_france all died on `--help` before this.
+# The repo rule is that anything we write works on Windows, and a tool whose --help crashes does not.
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError):  # already wrapped, or not a real console
+        pass
+
+
+
 CACHE_PATH = REPO_ROOT / "crm" / "site_contacts" / "checked.json"
 
 USER_AGENT = (
