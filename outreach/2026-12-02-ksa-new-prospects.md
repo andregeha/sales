@@ -245,8 +245,8 @@ Three options, and this is Andre's call:
 
 1. **Commission firm-by-firm discovery** on the eleven Tier 1 names — agent time, finds websites and
    switchboards where they exist, finds nothing where the firm has no presence.
-2. **Buy the data** — a paid provider for Gulf financial-services contacts.
-3. **A LinkedIn Sales Navigator seat** — the only reliable route to named operations and technology
+2. ~~Buy the data~~ — ruled out by Andre, 2026-12-02. No paid sources.
+3. ~~LinkedIn Sales Navigator seat~~ — ruled out by Andre, 2026-12-02. No paid sources.
    people at firms this new. Note that we do not scrape LinkedIn; this would be Andre working it by hand.
 
 Recommendation: (1) for the eleven Tier 1 firms first, because it is cheap and tells us how much of

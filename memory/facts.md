@@ -277,3 +277,34 @@
   be publicly queryable. Saudi family offices publish no people, no AUM and no contacts; circulating
   aggregator figures ("75+ family offices", "USD 400–500bn") are marketing-grade and unusable.
   — 2026-12-02, medium.
+- **The CMA register publishes no contact route for any firm — confirmed by inspection, not assumed.**
+  The Financial Market Institutions list carries only institution name, activity codes, a
+  "has not commenced" note and a "Last update" date. There is **no per-firm detail page**: the only
+  links on the page are breadcrumbs and social-share links. So no email, no phone, no website, no
+  officer name is obtainable from the Saudi register at any price. 41 pages × 6 rows = ~246 licensed
+  firms, paginated server-side. — inspected 2026-12-02, high.
+- **Wathq (`wathq.sa`) is the official Saudi instrument for company officers, and it is paid.**
+  Run as a Ministry of Commerce data platform, it exposes Commercial Registration and Commercial
+  Contract services that explicitly cover partners and **managers' powers** (صلاحيات المدراء), plus
+  Ministry of Investment data on foreign-invested entities and National Address detail. That is
+  precisely the named-person data no free source gives us for new Saudi CMIs. ⚠ It requires an
+  account and a paid subscription (portal or API), so it needs Andre's approval before anyone signs
+  up — this is the concrete form of the "buy the data" option, from a first-party government source
+  rather than a commercial aggregator. — 2026-12-02, high.
+- **A CMA commencement notice reports only the activity that just commenced, never the firm's full
+  licence — so the notice feed systematically UNDER-states what a firm is authorised to do.**
+  Measured 2026-12-02: of 21 firms the notice feed showed as advising- or arranging-only, **10 in
+  fact hold Managing Investments or MIOF** on the register (Joa, Tarmeez, Alternative Capital,
+  Khwarizmi, BIM, TAM, Dinar, Asbar Alosool, Osool & Bakheet, Sharaka). Any qualification done from
+  notices alone will discard real prospects. **The register is authoritative for current
+  permissions; the notice feed is authoritative for dates.** Use both, never one. — high.
+- **The CMA register is queryable by name over plain GET**, which we had not known:
+  `/en/Market/AuthorisedPersons/Pages/default.aspx?view=1AFDA661-63EF-4BDA-AE14-D64E0E8B12B0&FilterName=Title&FilterMultiValue=*<term>*`
+  It returns the firm, its full activity set and any "has not commenced" note. ⚠ A plain `curl` gets
+  only partial markup — the activity codes render in the browser, so read it there. 41 pages × 6
+  rows ≈ 246 licensed firms. — verified on 21 firms, 2026-12-02, high.
+- **Saudi contact discovery works, where a firm has any public footprint at all.** From 64 firms:
+  **39 now have a named person, 17 an own-domain website, 12 a published email or phone** — up from
+  1, ~3 and 0. The decisive technique was **searching the Arabic name from the CMA's Arabic notice**
+  (`cma.gov.sa/MediaCenter/NEWS/Pages/CMA_N_<id>.aspx`), because English transliterations of Saudi
+  firm names routinely fail. — 2026-12-02, high.

@@ -144,3 +144,10 @@ Andre's answers to the setup questions, and what follows from them.
   real portfolio permissions and will keep surfacing in any activity-based scan. *Why:* the system
   decision for each sits with the parent, not in Riyadh — and recording the reason once stops us
   paying to rediscover the same twelve firms every quarter.
+- **No paid data sources for contact discovery. Andre's call, 2026-12-02.** Ruled out: a Wathq
+  subscription (the Ministry of Commerce platform that exposes company managers and partners), paid
+  Gulf contact providers, and a LinkedIn Sales Navigator seat. *Why:* Andre decided it; the cost is
+  not justified at this stage. **Consequence, stated plainly:** named officers for new Saudi CMIs
+  must come from firms' own websites, CMA notices, Saudi press and Arabic-language search — and for
+  firms with no public footprint there will be no contact, however hard we look. That is now an
+  accepted limit of the Saudi dataset, not an open task.
