@@ -26,7 +26,7 @@ tags:
 - new-licence
 - asset-manager
 created: '2026-09-22'
-updated: '2026-09-22'
+updated: '2026-12-02'
 contacts: []
 fit:
   score: 60
@@ -46,5 +46,13 @@ activities:
     Licence 118, authorised 2026-06-16, D; Managing Investments and Operating Funds; Advising; C (register
     note: Has not commenced yet for Operating Funds). Detected by the automated register diff; every field
     here is as the register publishes it and nothing has been inferred. Not yet researched or enriched.'
+  link: https://cma.gov.sa/en/Market/AuthorisedPersons/Pages/default.aspx
+- date: '2026-12-02'
+  type: research
+  summary: 'Register change detected by the automated Saudi CMA register of licensed Financial Market
+    Institutions diff. authorised activities changed: ''Dealing; Managing Investments and Operating Funds;
+    Advising; Custody (register note: Has not commenced yet for Operating Funds)'' -> ''Dealing; Managing
+    Investments and Operating Funds; Advising; Custody''. Every value here is as the regulator publishes
+    it.'
   link: https://cma.gov.sa/en/Market/AuthorisedPersons/Pages/default.aspx
 next_action: null

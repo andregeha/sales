@@ -1,0 +1,23 @@
+{
+  "commit": "93398f533997bfe2d24f5213f77ca0a368186472",
+  "connectors": [
+    {
+      "backfill": false,
+      "baseline": false,
+      "changes": 6,
+      "created": 8,
+      "error": null,
+      "new_on_register": 12,
+      "ok": true,
+      "partial": true,
+      "register": "cma-saudi",
+      "skipped": 4,
+      "source": "Saudi CMA register of licensed Financial Market Institutions",
+      "total": 36
+    }
+  ],
+  "duration_s": 11.658,
+  "finished_at": "2026-12-02T10:23:14+00:00",
+  "ok": true,
+  "started_at": "2026-12-02T10:23:02+00:00"
+}
