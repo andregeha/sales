@@ -250,3 +250,30 @@
   number goes through Andre. — standing rule, high.
 - **Read-only on any client system.** Gaia can place real orders, post accounting and send SMS/email.
   — standing rule, high.
+
+## Saudi Arabia — how to read the CMA (2026-12-02)
+- **The CMA register's date column is "Last update", not a licence date, and it moves.** We store it
+  in a field named `licence_date`, which invites exactly the wrong reading. Measured: Azimut MENA
+  read 2026-09-02 in the September snapshot and 2026-11-22 today; WBL capital 2026-09-16 → 2026-11-25.
+  Never answer a "how many since <date>" question from that field. — measured 2026-12-02, high.
+- **The CMA states two real dates, in its announcements, and they are far apart.** The *licence date*
+  is the Board resolution; the *commencement date* is when the CMA confirms the firm has met its
+  commencement-of-business requirements and started trading. The gap is routinely 3–12 months and can
+  be years: Digital Two was licensed 2023-07-31 and commenced 2026-10-01. **Commencement is the
+  sales-relevant date** — a licensed firm that has not started has no book and nothing to buy for.
+  — CMA notices, 2026-12-02, high.
+- **Every CMA licensing event is a static page at a sequential id**: `https://cma.gov.sa/en/
+  MediaCenter/NEWS/Pages/CMA_N_<id>.aspx`. 3695 = 11 Dec 2024, 4168 = 1 Dec 2026; dates increase
+  monotonically with id. The listing page paginates client-side ("Total 562 Pages" at 6 per page,
+  so ~3,370 announcements), so **ids are the way in, not the listing**. This is the instrument that
+  turns Saudi from a roster snapshot into a dated event feed. — proven by a full 476-id walk,
+  2026-12-02, high.
+- **64 Saudi firms commenced business between 2025-01-01 and 2026-12-02. 31 of them run portfolios
+  (MI or MIOF) and are not a global branch; 11 of those commenced in 2026.** Zero of the 31 publish
+  an email or a phone number. — `outreach/2026-12-02-ksa-new-prospects.md`, 2026-12-02, high.
+- **There is no Saudi family-office licence or registration regime.** Confirmed negative, 2026-12-02.
+  The national investor register (Investment Law implementing regulations, Sep 2025) and the UBO
+  disclosure rules (effective 2025-04-03) are not family-office instruments, and neither is known to
+  be publicly queryable. Saudi family offices publish no people, no AUM and no contacts; circulating
+  aggregator figures ("75+ family offices", "USD 400–500bn") are marketing-grade and unusable.
+  — 2026-12-02, medium.

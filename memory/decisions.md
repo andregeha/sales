@@ -127,3 +127,20 @@ Andre's answers to the setup questions, and what follows from them.
   withdrawn; EFOA is approval-only with a no-solicitation policy. *Why:* this cell is not a sourcing
   failure to be fixed with a better scraper — it is a market that deliberately does not publish, and
   the realistic routes are events, referrals and engagement.
+- **Saudi prospects are ranked on the CMA's *commencement* date, not its licence date, and never on
+  the register's "Last update".** *Why:* the three are different dates and they disagree by years.
+  "Last update" moves whenever the CMA edits an entry, so it cannot answer a historical question at
+  all; the licence date marks authorisation, which can precede any actual business by 3–12 months
+  and in one measured case by three years. Commencement is the only one of the three that means a
+  firm has operations to run and a system to choose — which is the moment we are selling into.
+- **The CMA announcements archive is read by walking sequential ids, not by driving the listing
+  page.** *Why:* the listing paginates client-side over ~3,370 entries, while every announcement is
+  a static page at a predictable URL. The id walk is cheap, complete, diffable and has no browser
+  dependency — the opposite of the Dubai eSupply situation, where the only route was a stateful
+  browser app and we declined to build it.
+- **A global firm's Saudi branch is written down as ruled out, by name, rather than silently
+  skipped.** Azimut MENA, Standard Chartered, Brookfield, Neuberger Berman, StepStone, Arqaam,
+  State Street, Barclays, Evercore, General Atlantic, Union Bancaire Privée and BNY Mellon all hold
+  real portfolio permissions and will keep surfacing in any activity-based scan. *Why:* the system
+  decision for each sits with the parent, not in Riyadh — and recording the reason once stops us
+  paying to rediscover the same twelve firms every quarter.

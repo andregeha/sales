@@ -1541,3 +1541,39 @@ migration survive the gate. 221 connector tests green.
 ⚠ Separately, a live run caught TED dropping the connection mid-fetch (`WinError 10054`). The radar
 named the source, exited non-zero and refused to report a quiet day — the fail-loud contract working
 in the wild rather than only in a test.
+
+## 2026-12-02 — Saudi: the register could not answer the question, so we found the feed that could
+
+Andre asked for every new KSA prospect since 1 Jan 2025, licensed and unlicensed, ranked, with
+contacts and current status. The obvious answer would have been wrong twice over.
+
+First, the field. We store the CMA register's date column as `licence_date` and it is nothing of the
+kind — it is "Last update", and it **moves**: Azimut MENA read 2026-09-02 in September and 2026-11-22
+today. Answering from it would have returned "30 licensed since 2025", meaning "30 entries edited
+since 2025" — a different set, and mostly the wrong firms. Second, the window. The register page
+ships only the ~36 most-recently-updated of 242 firms, and our slice reached back only to 2026-07-22.
+Eighteen of the twenty-three months asked about were simply invisible.
+
+The fix was a different instrument. Every CMA licensing event is a static page at a sequential id
+(`.../Pages/CMA_N_<id>.aspx`); 3695 is 11 Dec 2024 and 4168 is 1 Dec 2026. Walking **every id in
+that range — 476 pages** — yielded 78 licensing notices and, with them, the two dates the CMA
+actually states: the Board resolution, and the commencement of business. They are 3–12 months apart
+as a rule, and three years apart for Digital Two. Commencement is the one that matters to us.
+
+**64 firms commenced between 2025-01-01 and today. 31 run portfolios and are not a global branch;
+11 of those commenced in 2026.** Cross-checked against the CMA's own annual report (32 licences in
+2025 against our 29) — close enough to trust the method, not close enough to call exhaustive. The
+feed also reports what no snapshot ever would: four licences cancelled, suspended or restricted.
+
+Also ran the register itself: Saudi 212 → 220, eight genuinely new firms.
+
+The unlicensed side came back thin and is reported as thin. Not one Saudi family office, merchant-
+family investment arm or endowment met the bar of a dated, sourced event since 2025-01-01, and
+**there is no family-office registration regime to read** — a confirmed negative, matching UAE.
+
+⚠ The finding that decides what happens next: of the 31 firms that qualify, **zero publish an email
+or a phone number**, and we hold one named person across the eleven freshest. Saudi reachability is
+9%. The registers have taken us as far as registers go.
+
+Brief: `outreach/2026-12-02-ksa-new-prospects.md`. Connector `cma_news.py` is being built so the
+476-page walk becomes a standing source rather than a thing we did once by hand.
