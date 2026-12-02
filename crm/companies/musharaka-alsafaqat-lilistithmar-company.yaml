@@ -28,7 +28,7 @@ tags:
 - saudi-arabia
 - cma-xlsx
 created: '2026-09-25'
-updated: '2026-09-25'
+updated: '2026-12-02'
 contacts: []
 fit:
   score: 50
@@ -49,4 +49,10 @@ activities:
     nothing has been inferred. Not yet researched or enriched. Runs 10 public/private fund(s) as of Q1
     2026 per the CMA's fund-count table.
   link: https://cma.gov.sa/AboutCMA/ResearchAndReports/opendata/Pages/default.aspx
+- date: '2026-12-02'
+  type: research
+  link: https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4148.aspx
+  summary: 'CMA announced 2026-11-09 that Musharaka Alsafaqat Lilistithmar Company has completed its commencement-of-business
+    requirements to conduct Advising. Licence/approval date stated in the notice: 2025-06-04. The announcement
+    date is when the CMA published it, not a stated commencement day.'
 next_action: null

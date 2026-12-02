@@ -11,6 +11,7 @@
 > | **CMA Saudi** | ✅ **Live (partial)** | Reads the register *page*, which server-renders 36 of 242 entries, newest-first. Catches new names; cannot see disappearances. Its API would be better but times out from Europe — try it from Riyadh. |
 > | **DFSA (DIFC)** | ✅ **Live** | Searchable by financial service. 396 Managing Assets + 38 banks + 33 fund admin. Telephone for most. |
 > | **FSRA (ADGM)** | ✅ **Live** | A clean JSON API — 497 firms with licence date, address, phone **and an email for over half**. The best source we have. |
+> | **CMA Saudi announcements** | Live (event feed) | `cma_news.py` - not a register: reads the CMA news archive by sequential id and emits dated events (licence commenced / cancelled / suspended / restricted, FinTech permits, fund approvals). Stated licence date, not 'Last update'. Runs in `run_all.py` as an auxiliary source; first walk ~12 min, daily ~1 min. |
 > | UAE CMA (onshore, ex-SCA) | ⬜ Not built | The remaining UAE regulator. |
 > | ACPR REGAFI | ⬜ Not built | Adjacent segments, low priority. |
 >

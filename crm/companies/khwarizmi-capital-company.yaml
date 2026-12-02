@@ -29,7 +29,7 @@ tags:
 - saudi-arabia
 - cma-xlsx
 created: '2026-09-25'
-updated: '2026-09-25'
+updated: '2026-12-02'
 contacts: []
 fit:
   score: 50
@@ -51,4 +51,10 @@ activities:
     fund(s) as of Q1 2026 per the CMA's fund-count table. Also shows SAR 248.0m in discretionary/fund
     AUM as of Q1 2026.
   link: https://cma.gov.sa/AboutCMA/ResearchAndReports/opendata/Pages/default.aspx
+- date: '2026-12-02'
+  type: research
+  link: https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4135.aspx
+  summary: 'CMA announced 2026-10-15 that Khwarizmi Capital Company has completed its commencement-of-business
+    requirements to conduct Advising. Licence/approval date stated in the notice: 2024-10-21. The announcement
+    date is when the CMA published it, not a stated commencement day.'
 next_action: null

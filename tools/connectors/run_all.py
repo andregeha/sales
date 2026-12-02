@@ -55,7 +55,7 @@ CONNECTOR_MODULES = [
 #:
 #: Deliberately excluded: `sirene_france` and `gleif_enrich`. Those are periodic sweeps over tens of
 #: thousands of rows, not daily passes, and running them here would make the daily run take hours.
-AUX_MODULES = ["multilateral_rfp", "adgpg_abudhabi", "boamp_france"]
+AUX_MODULES = ["multilateral_rfp", "adgpg_abudhabi", "boamp_france", "cma_news"]
 
 
 def _aux_summaries(mod_name: str, *, dry_run: bool) -> list[dict]:
@@ -78,7 +78,9 @@ def _aux_summaries(mod_name: str, *, dry_run: bool) -> list[dict]:
 
     for r in res.get("sources_ok", []):
         rows.append({
-            "register": key_for(r), "source": r["source"], "ok": True, "error": None,
+            # A source that is not an RFP radar names its own register key (cma-news), so it is
+            # not mislabelled "rfp:" and matches the crm/registers/<name>/ directory on the Sources view.
+            "register": r.get("register") or key_for(r), "source": r["source"], "ok": True, "error": None,
             # The organisation's own name, so the card reads "rfp:ebrd · EBRD procurement".
             "regulator": r["source"],
             # `total` is notices READ in our markets; `created` is genuine hits. A source can read
@@ -92,7 +94,7 @@ def _aux_summaries(mod_name: str, *, dry_run: bool) -> list[dict]:
         })
     for f in res.get("sources_failed", []):
         rows.append({
-            "register": key_for(f), "source": f["source"], "ok": False,
+            "register": f.get("register") or key_for(f), "source": f["source"], "ok": False,
             "regulator": f["source"],
             "error": f["error"], "total": None, "new_on_register": 0,
             "created": 0, "skipped": 0, "changes": 0,

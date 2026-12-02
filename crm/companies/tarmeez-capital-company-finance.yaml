@@ -47,4 +47,10 @@ activities:
     not commenced yet for Advising Activity). Detected by the automated register diff; every field here
     is as the register publishes it and nothing has been inferred. Not yet researched or enriched.'
   link: https://cma.gov.sa/en/Market/AuthorisedPersons/Pages/default.aspx
+- date: '2026-12-02'
+  type: research
+  link: https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4151.aspx
+  summary: 'CMA announced 2026-11-16 that Tarmeez Capital Company Finance has completed its commencement-of-business
+    requirements to conduct Managing Investments, Arranging. Licence/approval date stated in the notice:
+    2025-10-20. The announcement date is when the CMA published it, not a stated commencement day.'
 next_action: null

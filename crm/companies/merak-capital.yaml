@@ -32,7 +32,7 @@ tags:
 - fund-manager
 - new-licence-activity
 created: '2026-09-22'
-updated: '2026-09-23'
+updated: '2026-12-02'
 contacts:
 - name: Merak Capital — general enquiries
   title: General enquiries
@@ -79,6 +79,12 @@ activities:
     Every address here was printed on the firm''s own site and transcribed, never constructed — challenge
     any of it against the page it came from.'
   link: null
+- date: '2026-12-02'
+  type: research
+  link: https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4092.aspx
+  summary: 'CMA announced 2026-07-22 that Merak Capital has completed its commencement-of-business requirements
+    to conduct Managing Investments and Operating Funds. Licence/approval date stated in the notice: 2026-05-03.
+    The announcement date is when the CMA published it, not a stated commencement day.'
 next_action:
   who: Andre Geha
   what: Confirm the 2026-05-03 CMA licence-activity item on the CMA register and identify a named operations/compliance

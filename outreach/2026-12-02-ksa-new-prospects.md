@@ -168,7 +168,7 @@ portfolio permission the way Sukuk Capital just did:
 
 ---
 
-## Licences lost — four firms to stop chasing
+## Licences lost — five firms to stop chasing
 
 The same feed reports removals, which no register snapshot would have told us:
 
@@ -177,6 +177,7 @@ The same feed reports removals, which no register snapshot would have told us:
 | 2026-12-01 | Asela Wealth Capital | Licence cancelled |
 | 2025-12-30 | Asyaf Investment | Restrictions imposed |
 | 2025-08-19 | Edraj Capital | Licence cancelled |
+| 2025-06-03 | East Bridge Capital | Licence cancelled, at the firm's own request |
 | 2025-05-04 | Mekyal Financial Technologies | Licence suspended, fintech permission cancelled |
 
 ---

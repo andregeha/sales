@@ -1577,3 +1577,40 @@ or a phone number**, and we hold one named person across the eleven freshest. Sa
 
 Brief: `outreach/2026-12-02-ksa-new-prospects.md`. Connector `cma_news.py` is being built so the
 476-page walk becomes a standing source rather than a thing we did once by hand.
+
+## 2026-12-02 — `tools/connectors/cma_news.py`: the CMA announcements archive as a dated event feed
+
+Built the standing version of the 476-page hand walk. It reads `CMA_N_<id>.aspx` by sequential id
+(listing page is client-side paginated, so ids are the way in), classifies each notice, and emits
+`licence_commenced`, `licence_cancelled` / `licence_suspended` / `restrictions_imposed`,
+`fintech_permit` (tagged, never a licence), `fund_approved` (manager extracted, proposed to the
+candidate queue), plus `firm_renamed` / `firm_merged`, which we added because a rename makes a
+duplicate CRM record. Everything else is counted as `other`.
+
+- **Honesty contract.** A scan that cannot read its range raises: more than 2% of ids failing with
+  anything other than the 401-hole signature, 8 errors in a row, zero pages read, or more than 15% of a
+  range answering 401, and the run comes back as a named failure with no snapshot. 401 with the 16-byte
+  body is a recorded hole, re-probed every run. A 404 below the newest readable id counts against the guard;
+  a 404 past it is just the end of the archive.
+- **Snapshot and diff.** `crm/registers/cma-news/<date>.json` carries events, holes and the id high-water
+  mark. Next run resumes 25 ids behind it so a late-published page is caught. `--full` re-walks a range.
+  A second run on the same day merges into that day's snapshot rather than shrinking it.
+- **Writes.** `licence_commenced` for a CMI creates or updates a company record (only if announced within
+  180 days; older ones are snapshot-only so a first run does not dump two years into the CRM). Removals
+  flag the matching record and disqualify only a cancelled, never-worked one; restrictions and
+  suspensions are flagged, never disqualified. Fund managers and FinTech holders go to
+  `crm/candidates/` and never create. `--dry-run` writes nothing.
+- **Wired in.** `cma_news` is in `run_all.AUX_MODULES`. `_aux_summaries` now honours a `register` key a
+  source supplies, so the row reads `cma-news` (not `rfp:cma-news`) and matches the snapshot directory.
+- **Tests.** `tools/connectors/test_cma_news.py`, 88 tests, no network, real captured pages under
+  `tools/connectors/fixtures/cma_news/`. Includes the run_all short-key join test.
+- **Costs.** About 2 s per request from here; a full two-year walk takes 15-20 minutes, a daily run
+  about a minute. Run it once by hand before relying on it in `run_all`, or the first scheduled run walks
+  the whole archive.
+
+Corrections to what we believed going in: the hole list has an **eleventh** id (4143); the date column in
+the hand-run `scan.txt` was the first dd/mm/yyyy anywhere on the page, not the Publishing Date, so it is
+wrong for notices that quote an earlier date in the body (id 4115 reads 10/09 against a real 13/09);
+`crm.same_firm` returns the first of two perfect matches ("Investors Capital Company" hit two records),
+so cma_news resolves ties itself; and the notice states no commencement day, so `commenced_date` is the
+CMA's announcement date, an upper bound.

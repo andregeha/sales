@@ -17,7 +17,7 @@ source:
   detail: 'CMA "Institutions under supervision of CMA" quarterly Excel workbook (https://cma.gov.sa/AboutCMA/ResearchAndReports/opendata/Pages/default.aspx);
     licence east bridge capital. Snapshot: crm/registers/cma-saudi-xlsx/2026-09-25.json.'
   date: '2026-09-25'
-status: nurture
+status: disqualified
 stage: identified
 owner: Andre Geha
 tags:
@@ -27,8 +27,9 @@ tags:
 - fund-manager
 - saudi-arabia
 - cma-xlsx
+- cma-cancelled
 created: '2026-09-25'
-updated: '2026-09-25'
+updated: '2026-12-02'
 contacts: []
 fit:
   score: 50
@@ -39,7 +40,7 @@ fit:
     from the CMA "Institutions under supervision of CMA" quarterly Excel workbook at first sighting. Fit
     points are awarded only where the register itself states the fact; anything it is silent on scores
     zero rather than being assumed. Enrich before outreach.'
-  disqualified_reason: null
+  disqualified_reason: CMA cancelled the licence, announced 2025-06-03 (https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_3808.aspx)
 activities:
 - date: '2026-09-25'
   type: research
@@ -49,4 +50,10 @@ activities:
     inferred. Not yet researched or enriched. Runs 0 public/private fund(s) as of Q1 2024 per the CMA's
     fund-count table.
   link: https://cma.gov.sa/AboutCMA/ResearchAndReports/opendata/Pages/default.aspx
+- date: '2026-12-02'
+  type: research
+  link: https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_3808.aspx
+  summary: 'WARNING: CMA announced 2025-06-03 that this firm''s licence is CANCELLED (Cancellation of
+    Authorization to East Bridge Capital Company, upon its request). Do not contact on the strength of
+    an earlier licence signal. Source: https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_3808.aspx'
 next_action: null

@@ -26,7 +26,7 @@ tags:
 - new-licence
 - asset-manager
 created: '2026-09-22'
-updated: '2026-09-22'
+updated: '2026-12-02'
 contacts: []
 fit:
   score: 60
@@ -47,4 +47,11 @@ activities:
     Has not commenced yet for Advising activity). Detected by the automated register diff; every field
     here is as the register publishes it and nothing has been inferred. Not yet researched or enriched.'
   link: https://cma.gov.sa/en/Market/AuthorisedPersons/Pages/default.aspx
+- date: '2026-12-02'
+  type: research
+  link: https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4067.aspx
+  summary: 'CMA announced 2026-06-11 that Brookfield Arabia for Business Services has completed its commencement-of-business
+    requirements to conduct Managing Investments and Operating Funds. Licence/approval date stated in
+    the notice: 2025-10-06. The announcement date is when the CMA published it, not a stated commencement
+    day.'
 next_action: null

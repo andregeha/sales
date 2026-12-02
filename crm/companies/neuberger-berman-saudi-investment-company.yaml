@@ -26,7 +26,7 @@ tags:
 - new-licence
 - asset-manager
 created: '2026-09-22'
-updated: '2026-09-23'
+updated: '2026-12-02'
 contacts: []
 fit:
   score: 60
@@ -55,4 +55,11 @@ activities:
     note, not a structured field. Match was made on normalized name + country only, not a second identifier
     — treat as provisional and challenge if it looks wrong. Record: https://search.gleif.org/#/record/254900CUG6BCXVZ3RV42'
   link: null
+- date: '2026-12-02'
+  type: research
+  link: https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4068.aspx
+  summary: 'CMA announced 2026-06-11 that Neuberger Berman Saudi Investment has completed its commencement-of-business
+    requirements to conduct Managing Investments and Operating Funds. Licence/approval date stated in
+    the notice: 2025-12-07. The announcement date is when the CMA published it, not a stated commencement
+    day.'
 next_action: null

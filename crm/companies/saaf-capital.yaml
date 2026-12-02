@@ -26,7 +26,7 @@ tags:
 - new-licence
 - asset-manager
 created: '2026-09-22'
-updated: '2026-09-22'
+updated: '2026-12-02'
 contacts: []
 fit:
   score: 60
@@ -48,4 +48,17 @@ activities:
     diff; every field here is as the register publishes it and nothing has been inferred. Not yet researched
     or enriched.'
   link: https://cma.gov.sa/en/Market/AuthorisedPersons/Pages/default.aspx
+- date: '2026-12-02'
+  type: research
+  link: https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4074.aspx
+  summary: 'CMA announced 2026-06-24 that Saaf Capital has completed its commencement-of-business requirements
+    to conduct Managing Investments and Operating Funds, Advising. Licence/approval date stated in the
+    notice: 2025-12-22. The announcement date is when the CMA published it, not a stated commencement
+    day.'
+- date: '2026-12-02'
+  type: research
+  link: https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4099.aspx
+  summary: 'CMA announced 2026-08-12 that Saaf Capital has completed its commencement-of-business requirements
+    to conduct Arranging. Licence/approval date stated in the notice: 2025-12-22. The announcement date
+    is when the CMA published it, not a stated commencement day.'
 next_action: null

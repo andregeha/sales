@@ -146,13 +146,14 @@ No portfolio management, so no platform to sell. All nine checked individually a
 
 ---
 
-## Licences lost — stop chasing these four
+## Licences lost — stop chasing these five
 
 | Date | Firm | What happened |
 |---|---|---|
 | 2026-12-01 | Asela Wealth Capital | Licence cancelled |
 | 2025-12-30 | Asyaf Investment | Restrictions imposed |
 | 2025-08-19 | Edraj Capital | Licence cancelled |
+| 2025-06-03 | East Bridge Capital | Licence cancelled, at the firm's own request |
 | 2025-05-04 | Mekyal Financial Technologies | Licence suspended, fintech permission cancelled |
 
 ---
