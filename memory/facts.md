@@ -308,3 +308,13 @@
   1, ~3 and 0. The decisive technique was **searching the Arabic name from the CMA's Arabic notice**
   (`cma.gov.sa/MediaCenter/NEWS/Pages/CMA_N_<id>.aspx`), because English transliterations of Saudi
   firm names routinely fail. — 2026-12-02, high.
+- **Cloudflare email obfuscation is not a wall — it is a fetch limitation.** Five Saudi firms (Saaf,
+  TAM, Oud, Abyan, General Atlantic) publish an email that a plain HTTP client cannot see because
+  Cloudflare rewrites it for scrapers, while an ordinary browser renders it for every visitor.
+  Opening the pages in the browser pane recovered all five. Whenever a research pass reports an
+  address as "obfuscated", that is a job for the browser, not a dead end. — 2026-12-02, high.
+- **Argaam is not a directory of Saudi fund-manager officers, and never will be.** Its company
+  database covers Tadawul- and Nomu-listed companies only; searching an unlisted CMI returns an
+  empty result (tested with Sadara Capital, 2026-12-02). Of 64 new Saudi CMIs only Osool & Bakheet
+  is listed. Argaam is still good for dated *news* of a licence or fund launch. **Do not plan
+  another Argaam sweep for contacts.** — 2026-12-02, high.
